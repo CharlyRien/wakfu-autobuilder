@@ -7935,6 +7935,83 @@ class WakfuBuildSolverTest {
     }
 
     /**
+     * CERTIFIER_VERSION 65: a cumulable family whose marginals RISE (10, then +200 — Carnage III at level 110 is 49 then +50)
+     * is socketed as an ordered prefix, so its second shard is never worn alone. With 11 budget units for 10 normal slots the
+     * k-largest pricing took that +200 alone (1,550 mastery); the real best is 1,410 (both shards and eight 150s). Every pass
+     * must upper-bound the pinned CP-SAT optimum and the exact pass must now MEET it on every cell.
+     */
+    @Test
+    fun `max-damage certifier prices a rising-marginal family as an ordered prefix`() {
+        val params = fireMaxDamageParams(50).copy(useSublimations = true)
+        val carriers =
+            listOf(
+                ItemType.AMULET,
+                ItemType.BOOTS,
+                ItemType.HELMET,
+                ItemType.CAPE,
+                ItemType.BELT,
+                ItemType.CHEST_PLATE,
+                ItemType.SHOULDER_PADS,
+                ItemType.ONE_HANDED_WEAPONS,
+                ItemType.OFF_HAND_WEAPONS
+            )
+        val items =
+            carriers.mapIndexed { i, type -> equipment(i + 1, type, "Carrier$type", mapOf(Characteristic.MASTERY_ELEMENTARY_FIRE to 40 + 5 * i), maxShardSlots = 4) } +
+                listOf(
+                    equipment(20, ItemType.RING, "RingA", mapOf(Characteristic.MASTERY_ELEMENTARY_FIRE to 30), maxShardSlots = 4),
+                    equipment(21, ItemType.RING, "RingB", mapOf(Characteristic.MASTERY_ELEMENTARY_FIRE to 25), maxShardSlots = 4)
+                )
+        val rising =
+            sublimation(
+                9_900,
+                SublimationRarity.NORMAL,
+                SublimationKind.FLAT,
+                "Rising",
+                effects = listOf(SublimationEffect.Flat(Characteristic.MASTERY_ELEMENTARY, 10, valuesByLevel = listOf(10, 210))),
+                maxTier = 1,
+                maxStackLevel = 2,
+                cumulable = true
+            )
+        assertThat(rising.maxCopies).isEqualTo(2)
+        val flats =
+            (1..9).map { i ->
+                sublimation(
+                    9_900 + i,
+                    SublimationRarity.NORMAL,
+                    SublimationKind.FLAT,
+                    "Flat$i",
+                    effects = listOf(SublimationEffect.Flat(Characteristic.MASTERY_ELEMENTARY, 150))
+                )
+            }
+        val subs = listOf(rising) + flats
+        val pool = items.groupBy { it.itemType }
+        val (exact, fast, tier15) = WakfuBuildSolver.certifierExactFastTier15CellObjectivesForTest(params, pool, emptyList(), subs)
+        var compared = 0
+        for (ap in exact.keys.sorted()) {
+            val profile =
+                WakfuBuildSolver.timedMaxDamageProfileForTest(
+                    params.copy(maxDamageApTarget = ap),
+                    pool,
+                    emptyList(),
+                    subs,
+                    workers = 1,
+                    seconds = 20.0,
+                    applyDomination = false,
+                    deterministicLimit = 10.0
+                )
+            if (!profile.hasSolution) continue
+            check(profile.status == "OPTIMAL") { "AP=$ap: expected OPTIMAL on the tiny synthetic pool, got ${profile.status}" }
+            for ((label, value) in listOf("exact" to exact[ap], "tier-1.5" to tier15[ap], "fast" to fast[ap])) {
+                if (value == null || value < 0) continue
+                assertThat(value).describedAs("AP=%d: %s must upper-bound the pinned optimum", ap, label).isGreaterThanOrEqualTo(profile.rawObjective)
+            }
+            assertThat(exact[ap]).describedAs("AP=%d: the exact pass must meet the pinned optimum", ap).isEqualTo(profile.rawObjective)
+            compared++
+        }
+        assertThat(compared).isGreaterThan(0)
+    }
+
+    /**
      * CERTIFIER_VERSION 44 FUZZ LOCK B (CI-runnable) — the GUI-default request shapes. Every pool carries HP /
      * wind-resistance / dodge target rows (0-valued AND positive — the positive HP / dodge / resistance rows BIND at
      * level 50) with RUNES ON, so the model takes the GENERAL single-type rune fold (non-damage rune types are real

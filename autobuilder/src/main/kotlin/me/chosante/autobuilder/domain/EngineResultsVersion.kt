@@ -50,5 +50,7 @@ package me.chosante.autobuilder.domain
  * (`UnplacedSkillPoints`: a line lowered while the re-score, the validity, the stat gates and the credited sublimations stay
  * identical — no more points in block when nothing in the Luck branch is asked for). Same scores and badges, other skill
  * allocations. The request can also impose exact skill points (`WakfuBestBuildParams.forcedSkillPoints`).
+ * 9: CERTIFIER_VERSION 65 — the max-damage certificate prices a sublimation family's shards in their real order (no lone second
+ * Carnage III shard), so its bounds can only fall: a build saved "proven within X %" may now be proven optimal.
  */
-const val ENGINE_RESULTS_VERSION: Int = 8
+const val ENGINE_RESULTS_VERSION: Int = 9

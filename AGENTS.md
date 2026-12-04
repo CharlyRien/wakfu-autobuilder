@@ -410,7 +410,10 @@ found) is `≥` the ledger's `maxCellObjective`. Badge states: **proven optimal*
   whose tier sum must not exceed `maxStackLevel`. Cumulable normal flat/percent families use ordered carrier
   booleans at strictly improving highest exact k-shard sums, each priced by its family-level MARGINAL (whole-family percent-of-character-level rounding first), including
   conditional families sharing ONE condition. Structured effects stay single-shard. Certificates include every marginal
-  unit, relaxing the prefix so any real k-shard choice is covered even when marginals increase after rounding. Copy and
+  unit, relaxing the prefix so any real k-shard choice is covered even when marginals increase after rounding — except the
+  AP-cell certifier's pure-DI / pure-mastery BUDGETS, which take each family as an ORDERED prefix of its units
+  (`familyPrefixBudget`, CERTIFIER_VERSION 65): Carnage III's level-110 marginals rise (49, then 50), and crediting a lone 50
+  kept the 1.94 level-110 ledger one objective step above its proven optimum. Copy and
   conditional-copy variables must be seeded and registered to their marginal (`subByVar` / `subDerivedVars`) or explicitly
   dropped: NEVER let an unregistered leaf leak into constants. Forced levels pin the fewest available-tier shards at exactly
   that level; the AP-cell certifier credits all forced marginals and charges their slots, with no optional extras. The
