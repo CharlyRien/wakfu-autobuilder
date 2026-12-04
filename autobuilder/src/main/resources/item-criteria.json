@@ -6726,5 +6726,61 @@
     "itemId": 33389,
     "raw": "not HasAnotherSameEquipment()",
     "uniqueEquipped": true
+  },
+  {
+    "itemId": 33501,
+    "raw": "False",
+    "never": true
+  },
+  {
+    "itemId": 33522,
+    "raw": "not HasAnotherSameEquipment()",
+    "uniqueEquipped": true
+  },
+  {
+    "itemId": 33529,
+    "raw": "not HasAnotherSameEquipment()",
+    "uniqueEquipped": true
+  },
+  {
+    "itemId": 33530,
+    "raw": "not HasAnotherSameEquipment()",
+    "uniqueEquipped": true
+  },
+  {
+    "itemId": 33539,
+    "raw": "not HasAnotherSameEquipment()",
+    "uniqueEquipped": true
+  },
+  {
+    "itemId": 33551,
+    "raw": "not HasAnotherSameEquipment()",
+    "uniqueEquipped": true
+  },
+  {
+    "itemId": 33564,
+    "raw": "not HasAnotherSameEquipment()",
+    "uniqueEquipped": true
+  },
+  {
+    "itemId": 33571,
+    "raw": "not HasAnotherSameEquipment()",
+    "uniqueEquipped": true
+  },
+  {
+    "itemId": 33717,
+    "raw": "not HasAnotherSameEquipment()",
+    "uniqueEquipped": true
+  },
+  {
+    "itemId": 33721,
+    "raw": "GetCharac(\"FEROCITY\") > -10",
+    "statGates": [
+      {
+        "characteristic": "CRITICAL_HIT",
+        "comparison": "GT",
+        "value": -10
+      }
+    ]
   }
 ]

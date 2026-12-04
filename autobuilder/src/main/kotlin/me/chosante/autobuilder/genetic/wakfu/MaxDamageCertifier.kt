@@ -3233,7 +3233,8 @@ internal fun StatBuilder.certifyMaxPerHitAtApPass(
                     (weaponsRestricted || weaponsRelaxed || sub.condition?.type != SublimationConditionType.NO_OFFHAND_OR_TWO_HANDED)
             }
     // StatBuilder registers separate marginal units. Forced units all stay in constants/condition credits;
-    // optional units relax the ordered prefix (k largest units >= any real k-shard prefix), never under-counting.
+    // optional units in the DP stages relax the ordered prefix (k largest units >= any real k-shard prefix), never
+    // under-counting; the pure-DI / pure-mastery budgets keep it exactly (v65, [familyPrefixBudget]).
 
     // Pure-crit / pure-AP subs (a crit%-only or AP-only effect) form free BUDGETS that fill the gap
     // between the build's PRE-sub crit/AP (the tracked DP dimensions) and the pinned total; every other
@@ -3263,7 +3264,8 @@ internal fun StatBuilder.certifyMaxPerHitAtApPass(
         keptSubs.filter { isTransition(it.second) && it.first.rarity == SublimationRarity.NORMAL }
     // Merge only identical marginals of the SAME family and condition into a multiplicity stage.
     // Different marginals remain separate optional stages: taking the k largest relaxes the real ordered
-    // prefix and never under-counts. Every stage uses the family's existing shared condition gate.
+    // prefix and never under-counts (the harvest budgets below keep the order since v65). Every stage uses
+    // the family's existing shared condition gate.
     val normalTransitionStages =
         normalTransitionSubs
             .groupBy { Triple(it.first.stateId, it.first.condition, it.second) }
@@ -3289,12 +3291,13 @@ internal fun StatBuilder.certifyMaxPerHitAtApPass(
     // budgets. So they are pulled OUT of the DP stages (each stage sweeps the whole frontier, and the
     // DI × mastery × copies combinatorics were what inflated it under stacking) and priced at HARVEST:
     // free slots = subCap − n0 − critGapSubs − apGapSubs, and the bound enumerates every split
-    // k_DI + k_graw ≤ free over the two prefix-sum arrays. The reachable value set is IDENTICAL to the
-    // staged encoding (sorted-prefix selection is exact for a mono-axis family, and slots are charged
-    // the same way), so every certified value must be unchanged — locked by the fuzz == CP-SAT suite
-    // and the banked 245 oracle. Anything conditional / ramp / conversion / best-element keeps its
+    // k_DI + k_graw ≤ free over the two prefix-sum arrays. In v15 the reachable value set was IDENTICAL
+    // to the staged encoding (sorted-prefix selection, slots charged the same way), so every certified
+    // value was unchanged — locked by the fuzz == CP-SAT suite and the banked 245 oracle. Anything conditional / ramp / conversion / best-element keeps its
     // exact per-state DP stage; an all-zero Raw (e.g. an off-element DI sub in a mono-element
-    // scenario) is dropped outright (it can never move a max, it only wasted a stage).
+    // scenario) is dropped outright (it can never move a max, it only wasted a stage). Since v65 the
+    // budgets are ordered family prefixes, below: the sorted prefix was exact only while a family's
+    // marginals did not rise.
     fun isBudgetEligible(sub: Sublimation) = sub.condition == null && sub.perStatStep == null && sub.conversion == null && sub.bestElementConcentration == null
 
     fun isZeroRaw(r: Raw) = r.di == 0L && r.m == 0L && r.critM == 0L && r.mp == 0L && r.crit == 0 && r.ap == 0
@@ -3302,15 +3305,41 @@ internal fun StatBuilder.certifyMaxPerHitAtApPass(
     fun isPureDi(r: Raw) = r.di != 0L && r.m == 0L && r.critM == 0L && r.mp == 0L && r.crit == 0 && r.ap == 0
 
     fun isPureGraw(r: Raw) = r.di == 0L && (r.m != 0L || r.critM != 0L) && r.mp == 0L && r.crit == 0 && r.ap == 0
-    // One entry PER COPY (the multiplicity re-expands here — a family unit is one socketed copy).
-    val diBudgetUnits =
-        normalTransitionStages
-            .filter { (sub, r, _) -> isBudgetEligible(sub) && isPureDi(r) && r.di > 0 }
-            .flatMap { (_, r, mult) -> List(mult) { r.di } }
-    val grawBudgetUnits =
-        normalTransitionStages
-            .filter { (sub, r, _) -> isBudgetEligible(sub) && isPureGraw(r) }
-            .flatMap { (_, r, mult) -> List(mult) { r.m to r.critM } }
+    // ORDERED FAMILY PREFIXES (CERTIFIER_VERSION 65). A cumulable family is socketed as an ordered prefix of its marginal
+    // units: the model chains copy_j ≤ copy_{j−1} (createSublimationModel), so its j-th unit is only ever worn beside the
+    // j−1 before it. Its marginals need not decrease: Carnage III at level 110 is 49 for one shard (45 % of 110, floored)
+    // then +50 for the second (90 % → 99). Pricing the budget by the k LARGEST units (v15–v64) credited a lone 50 no build
+    // can socket — the 1.94 level-110 ledger sat 0.07 % above its CP-SAT-proven optimum, so the badge was never won. Each
+    // budget is now an exact knapsack over the families' ordered prefixes ([familyPrefixBudget]): best[k] = the most any
+    // choice of prefixes, k units in all, adds. Still an upper bound of every real build (each socketed family IS a prefix
+    // of its units; a unit dropped from a family — a pure-DI unit ≤ 0 — only lets the later ones in cheaper), and never
+    // above the old sorted prefix.
+    val unitOrdinal: Map<Sublimation, Int> =
+        buildMap {
+            subModel.subVars.keys.forEach { put(it, 1) }
+            subModel.copyVars.values.forEach { vars -> vars.forEachIndexed { i, v -> subByVar[v]?.let { put(it, i + 2) } } }
+        }
+
+    val diBudgetUnitList = normalTransitionSubs.filter { (sub, r) -> isBudgetEligible(sub) && isPureDi(r) && r.di > 0 }
+    val grawBudgetUnitList = normalTransitionSubs.filter { (sub, r) -> isBudgetEligible(sub) && isPureGraw(r) }
+    // A family is keyed by its stateId, so two modelled NORMAL subs sharing one would chain unrelated units (an under-count):
+    // bail (sound) rather than trust the catalog's uniqueness. Likewise a budget unit of unknown shard order.
+    val budgetStateIds = (diBudgetUnitList + grawBudgetUnitList).map { it.first.stateId }.toSet()
+    val sharedStateId =
+        subModel.subVars.keys
+            .filter { it.rarity == SublimationRarity.NORMAL && it.stateId in budgetStateIds }
+            .groupBy { it.stateId }
+            .values
+            .any { it.size > 1 }
+    if (sharedStateId || (diBudgetUnitList + grawBudgetUnitList).any { it.first !in unitOrdinal }) return Long.MAX_VALUE
+
+    fun orderedFamilies(units: List<Pair<Sublimation, Raw>>): List<List<Raw>> =
+        units
+            .groupBy { it.first.stateId }
+            .values
+            .map { family -> family.sortedBy { unitOrdinal.getValue(it.first) }.map { it.second } }
+    val diBudgetFamilies = orderedFamilies(diBudgetUnitList).map { family -> family.map { it.di } }
+    val grawBudgetFamilies = orderedFamilies(grawBudgetUnitList).map { family -> family.map { it.m to it.critM } }
     // What is LEFT for the DP: mixed-axis (DI↔MP), ramps, conditionals — and a pure-DI ≤ 0 unit is
     // dropped like a zero Raw (a maximizing bound never sockets a strictly harmful unconditional sub).
     val stagedTransitions =
@@ -3353,26 +3382,16 @@ internal fun StatBuilder.certifyMaxPerHitAtApPass(
                 else -> maxOf(ramps.maxOf { it.threshold.toLong() + Math.ceilDiv(it.cap, it.perStep) } - mpFreeMax + laterDebit, rowFloor ?: Long.MIN_VALUE)
             }
         }
-    val diBudgetSorted = diBudgetUnits.sortedDescending()
-    val diPrefix =
-        LongArray(minOf(diBudgetSorted.size, subCap) + 1).also { p ->
-            for (i in 1 until p.size) p[i] = p[i - 1] + diBudgetSorted[i - 1]
-        }
+    val diPrefix = familyPrefixBudget(diBudgetFamilies, subCap)
 
     // The graw value of a mastery/critM unit depends on the crit rate it is folded at — build the
-    // sorted prefix per effective crit (a handful of units; negligible). Negative-valued units at this
-    // c are excluded (never part of a max).
-    fun grawBudgetPrefix(cEff: Long): LongArray {
-        val vals =
-            grawBudgetUnits
-                .map { (m, cm) -> (400L + cEff) * m + 5L * cEff * cm }
-                .filter { it > 0L }
-                .sortedDescending()
-        val n = minOf(vals.size, subCap)
-        val prefix = LongArray(n + 1)
-        for (i in 0 until n) prefix[i + 1] = prefix[i] + vals[i]
-        return prefix
-    }
+    // family budget per effective crit (a handful of units; negligible). A prefix never has to be taken
+    // whole: a family whose units all lose at this c simply stays out.
+    fun grawBudgetPrefix(cEff: Long): LongArray =
+        familyPrefixBudget(
+            grawBudgetFamilies.map { family -> family.map { (m, cm) -> (400L + cEff) * m + 5L * cEff * cm } },
+            subCap
+        )
 
     // The harvest bound over every budget split: max over k_DI + k_graw ≤ free of
     // (dBase + diPrefix[k_DI]) × (gBase + gp[k_graw]). Both prefixes are non-decreasing, so for a fixed
@@ -5726,6 +5745,35 @@ internal fun StatBuilder.certifyMaxPerHitAtApPass(
                 "critSecret=${critSecret?.name?.en ?: "-"} weaponsRestricted=$weaponsRestricted " +
                 "stages=$statStages states=$statStates points=$statPoints addCalls=${Frontier.statsAddCalls}"
         )
+    }
+    return best
+}
+
+/**
+ * The most a sublimation BUDGET adds with k units, for every k ≤ [cap]: `best[k]` = max of Σ_f P_f(j_f) over Σ_f j_f ≤ k, where
+ * each family f (its marginal unit values in shard order) is socketed as an ordered prefix of length j_f and P_f is its prefix sum.
+ * Non-decreasing in k (every family may stay out), so the harvest's endpoint argument (`budgetMax`) still holds. Sized
+ * `min(total units, cap) + 1`. With non-increasing marginals in every family it equals the old sorted prefix exactly; otherwise it
+ * is lower, and still covers every real build (a build's family loadout IS such a choice of prefixes).
+ */
+internal fun familyPrefixBudget(
+    families: List<List<Long>>,
+    cap: Int,
+): LongArray {
+    val size = minOf(families.sumOf { it.size }, maxOf(cap, 0)) + 1
+    var best = LongArray(size)
+    for (family in families) {
+        if (family.isEmpty()) continue
+        val prefix = LongArray(family.size + 1)
+        for (i in family.indices) prefix[i + 1] = prefix[i] + family[i]
+        val next = best.copyOf()
+        for (k in 1 until size) {
+            for (j in 1..minOf(family.size, k)) {
+                val v = best[k - j] + prefix[j]
+                if (v > next[k]) next[k] = v
+            }
+        }
+        best = next
     }
     return best
 }

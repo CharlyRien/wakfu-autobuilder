@@ -22,7 +22,9 @@ enum class Rarity {
  * `itemProperties.json`): 12 `EXCLUSIVE_EQUIPMENT_ITEM_2` ("[Relique2]") for [EPIC] and 8 `EXCLUSIVE_EQUIPMENT_ITEM`
  * ("[Relique]") for [RELIC]. On the 1.93 data property 8 is on exactly the 99 RELIC items, and property 12 on all 115 EPIC
  * items plus two COMMON ones (18691 Piquants du Guerrier Trool anciens, 18693 Sain Turastil ancienne): the game refuses
- * either of those two next to an epic item, or next to each other. An item reads its group through
+ * either of those two next to an epic item, or next to each other. Since 1.94.3 four level-65 items carry NEITHER property
+ * (EPIC 33523 / 33553, RELIC 33524 / 33554); the game still refuses two relics (checked in game, 2026-12-03), so they stay
+ * in their rarity's group like every other epic / relic: 117 EPIC-group epics and 101 relics. An item reads its group through
  * [Equipment.exclusiveGroup].
  *
  * The group decides the BUDGET only. Which item can host an epic / relic SUBLIMATION stays its [Rarity]: we ASSUME the

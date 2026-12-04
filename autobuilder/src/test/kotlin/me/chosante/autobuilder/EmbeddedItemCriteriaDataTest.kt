@@ -24,10 +24,10 @@ class EmbeddedItemCriteriaDataTest {
         assertThat(criteria).allMatch { it.itemId in equipments }
         assertThat(criteria).allMatch { equipments.getValue(it.itemId).equipCriterion == it }
         assertThat(equipments.values.count { it.equipCriterion != null }).isEqualTo(criteria.size)
-        // 1.93: 1063 pool items carry an EQUIP criterion — 816 of them only "never two of the same ring".
-        assertThat(criteria).hasSize(1063)
+        // 1.94: 1073 pool items carry an EQUIP criterion — 824 of them only "never two of the same ring".
+        assertThat(criteria).hasSize(1073)
         assertThat(criteria.count { it.uniqueEquipped && !it.constrainsBuild && it.statGates.isEmpty() && it.playerState.isEmpty() })
-            .isEqualTo(816)
+            .isEqualTo(824)
     }
 
     @Test
@@ -87,8 +87,8 @@ class EmbeddedItemCriteriaDataTest {
     }
 
     @Test
-    fun `four items can never be equipped`() {
-        assertThat(criteria.filter { it.never }.map { it.itemId }).containsExactly(32988, 33375, 33376, 33377)
+    fun `five items can never be equipped`() {
+        assertThat(criteria.filter { it.never }.map { it.itemId }).containsExactly(32988, 33375, 33376, 33377, 33501)
     }
 
     @Test
@@ -101,7 +101,7 @@ class EmbeddedItemCriteriaDataTest {
                 .single()
                 .toString()
         ).contains("ACTION_POINT", "max=true", "LE", "11")
-        assertThat(criteria.count { it.statGates.isNotEmpty() }).isEqualTo(149)
+        assertThat(criteria.count { it.statGates.isNotEmpty() }).isEqualTo(150)
         assertThat(criteria.count { it.playerState.isNotEmpty() }).isEqualTo(36)
         assertThat(
             byId

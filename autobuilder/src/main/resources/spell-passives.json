@@ -6671,17 +6671,6 @@
         "kind": "damage",
         "characteristic": null,
         "base": 0,
-        "inc": 1.5,
-        "conditional": false,
-        "criterion": null,
-        "durationBase": 0,
-        "permanent": false
-      },
-      {
-        "actionId": 1,
-        "kind": "damage",
-        "characteristic": null,
-        "base": 0,
         "inc": 0.15,
         "conditional": false,
         "criterion": null,
@@ -6781,9 +6770,9 @@
     "gfxId": 7215,
     "description": {
       "fr": "Ce passif augmente la portée du Sacrieur. En contrepartie, les gains d'Armure sont annulés si le Sacrieur n'est pas au contact d'un autre combattant.",
-      "en": "This passive increases the range of the sacrier. In exchange, Armor gains are reduced by 100% if the Sacrier is not adjacent to another fighter.",
-      "es": "Este pasivo aumenta el alcance del sacrógrito. A cambio, las ganancias de armadura se reducen a 0 si el sacrógrito no está en contacto con otro luchador.",
-      "pt": "Este passivo aumenta o alcance do Sacrier. Em contrapartida, os ganhos de armadura serão reduzidos pela 0 se o Sacrier não estiver em contato com outro combatente."
+      "en": "This passive increases the Sacrier's range. In exchange, Armor gains are canceled if the Sacrier is not adjacent to another fighter.",
+      "es": "Este pasivo aumenta el alcance del sacrógrito. A cambio, las ganancias de armadura se anulan si el sacrógrito no está en contacto con otro luchador.",
+      "pt": "Este passivo aumenta o alcance do Sacrier. Em contrapartida, os ganhos de armadura serão cancelados se o Sacrier não estiver em contato com outro combatente."
     },
     "effectIds": [
       353425,
@@ -6825,10 +6814,10 @@
     "class": "SACRIEUR",
     "gfxId": 7216,
     "description": {
-      "fr": "Permet de débloquer le sort Armure brûlante à la place de Martyr. Avec l'armure brûlante, tous les retours de flamme sont convertis en Armure, mais le Sacrieur subit son Armure en retour de flammes au début de son tour.",
-      "en": "Unlocks the Burning Armor spell instead of Martyr. With Burning Armor, all Flame Returns are converted to Armor, but the Sacrier suffers their Armor as Flame Returns at the start of their turn.",
-      "es": "Permite desbloquear el hechizo Armadura Ardiente en lugar de Mártir. Con Armadura Ardiente, todos los Reavivar la Llama se convierten en armadura, pero el sacrógrito sufre su armadura en Reavivar la Llama al principio de su turno.",
-      "pt": "Permite desbloquear o feitiço Armadura Ardente no lugar de Mártir. Com Armadura Ardente, todos os Retornos das Chamas são convertidos em armadura, mas o Sacrier sofre sua armadura em Retorno das Chamas no começo de seu turno."
+      "fr": "Permet de débloquer le sort Armure brûlante à la place de Martyr. Avec l'armure brûlante, tous les retours de flamme sont convertis en Armure, mais le Sacrieur subit son Armure en perte de PV au début de son tour.",
+      "en": "Unlocks the Burning Armor spell instead of Martyr. With Burning Armor, all Flame Returns are converted to Armor, but the Sacrier suffers HP loss equivalent to their Armor at the start of their turn.",
+      "es": "Permite desbloquear el hechizo Armadura Ardiente en lugar de Mártir. Con Armadura Ardiente, todos los Reavivar la Llama se convierten en armadura, pero el sacrógrito sufre su armadura en pérdida de PdV al principio de su turno.",
+      "pt": "Permite desbloquear o feitiço Armadura Ardente no lugar de Mártir. Com a Armadura Ardente, todos os Retornos das Chamas são convertidos em armadura, mas o Sacrier sofre sua armadura em perda de PV no começo de seu turno."
     },
     "effectIds": [
       417456
@@ -7063,10 +7052,10 @@
     "class": "SACRIEUR",
     "gfxId": 7224,
     "description": {
-      "fr": "Le Sacrieur s'enflamme s'il finit au contact d'un ennemi. Si aucun ennemi n'est à son contact au début de son tour en étant immolé, il subit un retour de flamme.",
-      "en": "The Sacrier catches fire if they end their turn adjacent to an enemy. If no enemies are adjacent to the Sacrier when they start their turn while immolated, the Sacrier suffers a Flame Return.",
-      "es": "El sacrógrito se vuelve Ardiente si termina en contacto con un enemigo. Si ningún enemigo está en contacto con él al principio de su turno estando inmolado, sufre un Reavivar la Llama.",
-      "pt": "O Sacrier fica flamejante se terminar em contato com um inimigo. Se ele não estiver em contato com nenhum inimigo no início de seu turno e estiver imolado, ele sofre um Retorno das Chamas."
+      "fr": "Le Sacrieur s'enflamme s'il finit au contact d'un ennemi. Si aucun ennemi n'est à son contact au début de son tour, il subit un retour de flamme.",
+      "en": "The Sacrier catches fire if they end their turn adjacent to an enemy. If no enemies are adjacent to the Sacrier at the start of the Sacrier's turn, the Sacrier suffers a Flame Return.",
+      "es": "El sacrógrito se vuelve Ardiente si termina en contacto con un enemigo. Si ningún enemigo está en contacto con él al principio de su turno, sufre un Reavivar la Llama.",
+      "pt": "O Sacrier fica flamejante se terminar em contato com um inimigo. Se ele não estiver em contato com nenhum inimigo no início de seu turno, ele sofre um Retorno das Chamas."
     },
     "effectIds": [
       353439
@@ -7648,7 +7637,7 @@
       "fr": "Permet au Roublard de renforcer l'outil précieux qu'est le Roublabot. En plus de gagner des PA et des PM, il peut cibler d'autres combattants que les bombes du Roublard, mais il meurt à la fin de son tour.",
       "en": "Lets the Rogue strengthen that valuable tool, the Boombot. In addition to gaining AP and MP, it can target fighters other than the Rogue's own bombs, but it dies at the end of its turn.",
       "es": "Permite al tymador reforzar su preciada herramienta: el tymobot. Además de ganar PA y PM, puede seleccionar a otros luchadores aparte de las bombas del tymador, pero muere al final de su turno.",
-      "pt": "Permite que o Ladino tenha mais bombas e Ladinobot no campo e reforça o Ladinobot, que é uma ferramenta preciosa."
+      "pt": "Permite que o Ladino reforce o Ladinobot, que é uma ferramenta preciosa. Além de ganhar PA e PM, ele pode visar outros combatentes além das bombas do Ladino, mas morre no fim do seu turno."
     },
     "effectIds": [
       264352
@@ -7668,7 +7657,7 @@
       "fr": "Grande évasion",
       "en": "Great Escape",
       "es": "Gran Evasión",
-      "pt": "Bugigangas Evoluídas"
+      "pt": "Grande Evasão"
     },
     "breedId": 13,
     "class": "ROUBLARD",
@@ -7677,7 +7666,7 @@
       "fr": "Si le Roublard utilise Ruse pour changer de mode, il échange de position avec la bombe la plus éloignée, dans un rayon maximum de 6 cases, puis la fait exploser.",
       "en": "If the Rogue uses Ruse to change modes, they switch places with the farthest bomb, within a radius of 6 cells, and then detonate it.",
       "es": "Si el tymador utiliza un ardid para cambiar de modo, intercambia de posición con le bomba más alejada, en un radio máximo de 6 casillas, luego la a hace explotar.",
-      "pt": "Faz todas as bugigangas do Ladino evoluírem, aumentando o alcance dos feitiços citados."
+      "pt": "Se o Ladino utiliza Astúcia para mudar de modo, ele troca de posição com a bomba mais afastada em um raio de 6 células e depois a explode."
     },
     "effectIds": [
       367913
@@ -7735,7 +7724,7 @@
       "fr": "Les bombes évoluent plus vite, mais le Roublard ne peut en poser qu'une de chaque élément par tour.",
       "en": "Bombs evolve faster, but the Rogue can only place one of each element per turn.",
       "es": "Las bombas evolucionan más rápido, pero el tymador solo puede poner una de cada elemento por turno.",
-      "pt": "Como este passivo aumenta o tamanho e os danos do Muro de Pólvora, aconselha-se não deixar nenhum pavio por perto."
+      "pt": "As bombas evoluem mais rápido, mas o Ladino só pode colocar uma de cada elemento por turno."
     },
     "effectIds": [
       368106
@@ -7764,7 +7753,7 @@
       "fr": "À la fin de son tour, le Roublard utilise les bombes à son contact pour se protéger en absorbant leurs résistances.",
       "en": "At the end of their turn, the Rogue uses bombs adjacent to them as a shield by absorbing their resistance.",
       "es": "Al final de su turno, el tymador utiliza las bombas en contacto con él para protegerse absorbiendo sus resistencias.",
-      "pt": "Reforça a túnica e as armas do Ladino, aumentando seus pontos de vida e os de suas bombas."
+      "pt": "No final do turno, o Ladino utiliza as bombas em contato com ele para se proteger, absorvendo a resistência delas."
     },
     "effectIds": [
       395592,
@@ -7823,7 +7812,7 @@
       "fr": "Lame rouillée",
       "en": "Rusty Blade",
       "es": "Hoja Oxidada",
-      "pt": "Mira Telescópica"
+      "pt": "Lâmina Enferrujada"
     },
     "breedId": 13,
     "class": "ROUBLARD",
@@ -7852,7 +7841,7 @@
       "fr": "Maître des lames",
       "en": "Blade Master",
       "es": "Maestro de las Hojas",
-      "pt": "Mestre Ladino"
+      "pt": "Mestre das Lâminas"
     },
     "breedId": 13,
     "class": "ROUBLARD",
@@ -7882,7 +7871,7 @@
       "fr": "Mur de poudre",
       "en": "Powder Wall",
       "es": "Pared de Pólvora",
-      "pt": "K-Boom"
+      "pt": "Muro de Pólvora"
     },
     "breedId": 13,
     "class": "ROUBLARD",
@@ -7891,7 +7880,7 @@
       "fr": "Le Roublard peut créer des Murs de poudre en alignant des bombes à moins de 5 cases les unes des autres. Le Mur de poudre inflige des dommages à tous les combattants qui commencent leur tour dedans.",
       "en": "The Rogue can create Powder Walls by placing bombs in a line spaced less than 5 cells apart. The Powder Wall inflicts damage on all fighters who start their turn inside it.",
       "es": "El tymador puede crear paredes de pólvora alineando bombas a menos de 5 casillas unas de otras. La pared de pólvora inflige daños a todos los luchadores que empiecen su turno en ella.",
-      "pt": "\"K-Boom\" é o som de uma bomba explodindo, mas também do coração batendo por um aliado carente de danos. Um bom incentivo para aplicar uma boa surra!"
+      "pt": "O Ladino pode criar Muros de Pólvora alinhando as bombas a menos de 5 células umas das outras. O Muro de Pólvora inflige danos a todos os combatentes que começam seus turnos lá dentro."
     },
     "effectIds": [
       372016,
@@ -7923,7 +7912,7 @@
       "fr": "Au début de son tour, le Roublard échange de position avec sa bombe la plus proche, située à 4 cases maximum, puis la stabilise.",
       "en": "At the start of their turn, the Rogue switches places with their closest bomb, up to 4 cells away, then stabilizes it.",
       "es": "Al principio de su turno, el tymador intercambia de posición con su bomba más cercana situada a 4 casillas como máximo, luego la estabiliza.",
-      "pt": "Oferece uma mobilidade excepcional ao Ladino em detrimento de seus danos diretos. Porém, os danos das bombas e do Muro de Pólvora continuam muito elevados graças ao ganho de combo."
+      "pt": "No início do turno, o Ladino troca de lugar com sua bomba mais próxima, situada a 4 células no máximo, e depois a estabiliza."
     },
     "effectIds": [
       367829
@@ -8156,7 +8145,7 @@
     "class": "ROUBLARD",
     "gfxId": 2335,
     "description": {
-      "fr": "Le Roublard regagne des PA en déplaçant ses bombes, mais les bombes déplacées perdent 1 niveau. Le Roublard peut regagner 3 PA maximum par tour.",
+      "fr": "Le Roublard regagne des PA en déplaçant ses bombes, mais les bombes déplacées perdent 1 niveau. Le Roublard peut regagner 6 PA maximum par tour.",
       "en": "The Rogue regains AP by moving their bombs, but the bombs lose 1 level after being moved. The Rogue can regain up to 3 AP per turn.",
       "es": "El tymador recupera PA desplazando sus bombas, pero las bombas desplazadas pierden 1 nivel. El tymador puede recuperar 3 PA como máximo por turno.",
       "pt": "O Ladino recupera PA deslocando suas bombas, mas as bombas deslocadas perdem 1 nível. O Ladino pode recuperar 3 PA máx. por turno."

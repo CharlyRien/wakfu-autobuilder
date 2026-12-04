@@ -12,5 +12,5 @@ package me.chosante.common
  * version from Ankama's CDN, rewrites this constant, and regenerates every data artifact in this repository.
  */
 object WakfuData {
-    const val VERSION: String = "1.93.1.62"
+    const val VERSION: String = "1.94.3.65"
 }

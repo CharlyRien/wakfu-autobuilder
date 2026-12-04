@@ -424,7 +424,7 @@ object WakfuBuildSolver {
      * bound stays an upper bound of the gated optimum) and the domination pre-filter only keeps MORE items (a gated item never
      * evicts an ungated one; a swap never moves a gated total the wrong way) — a bound cached before stays an upper bound.
      * 58: the domination pre-filter — which feeds every certificate's pool — ignores the stat gates that can never fail (the
-     * model's own `holdsOnEvery` test on the out-of-combat reach, narrowed by the caps: the 89 `critical hit > −10` gates, implied
+     * model's own `holdsOnEvery` test on the out-of-combat reach, narrowed by the caps: the 90 `critical hit > −10` gates, implied
      * by the `≥ −9` crit cap) and protects only the gates of the gated items it KEEPS (a least fixpoint over the gate sources:
      * a gated item it evicts no longer pins its stats in every other slot; argument in `filterDominatedPool`). The reduced pool's
      * optimum is unchanged; it is only smaller (the free lvl-245 max-damage pool: 5 401 → 3 718 items, 680 with the gates
@@ -462,8 +462,14 @@ object WakfuBuildSolver {
      * III credit nothing in a berserk scenario. That only lowers values, but the same decode turns Critique tactique III (a forced
      * sub) into a combat-conditional one: its −9 % damage, credited in a berserk scenario before, is gone, which RAISES that
      * optimum. A disk-cached v63 bound (keyed on the sub ids, not their effects) could be too low there, so 63 is not reused.
+     *
+     * v65 — the AP-cell certifier prices its pure-DI / pure-mastery sublimation budgets as ORDERED family prefixes
+     * ([familyPrefixBudget]) instead of the k largest marginal units: a family's j-th shard is only worn beside the j−1 before
+     * it, and Carnage III's marginals rise at level 110 (49, then 50), so a lone 50 was credited. That lifted the 1.94
+     * level-110 fire ledger one objective step above its CP-SAT-proven optimum (1,509,950 vs 1,508,940) and the badge was
+     * never won. Bounds only fall (64 shipped in 1.19.0, so a new number anyway).
      */
-    const val CERTIFIER_VERSION: Int = 64
+    const val CERTIFIER_VERSION: Int = 65
 
     /**
      * A/B kill switch of the mixed-rune count carriers on the production path (`WAKFU_MD_MIXED_RUNES=0` ⇒ the ≤ v61

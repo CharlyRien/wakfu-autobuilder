@@ -404,7 +404,7 @@
       "fr": "Alternance II",
       "en": "Alternation II",
       "es": "Alternancia II",
-      "pt": "Runa Relíquia de Alternância II"
+      "pt": "Alternância II"
     },
     "rarity": "RELIC",
     "shardsByTier": {
@@ -414,7 +414,7 @@
           "fr": "Alternance II",
           "en": "Alternation II",
           "es": "Alternancia II",
-          "pt": "Runa Relíquia de Alternância II"
+          "pt": "Alternância II"
         }
       }
     },
@@ -582,7 +582,7 @@
       "fr": "Excès",
       "en": "Excess",
       "es": "Exceso",
-      "pt": "Runa Relíquia de Excesso"
+      "pt": "Excesso"
     },
     "rarity": "RELIC",
     "shardsByTier": {
@@ -592,7 +592,7 @@
           "fr": "Excès",
           "en": "Excess",
           "es": "Exceso",
-          "pt": "Runa Relíquia de Excesso"
+          "pt": "Excesso"
         }
       }
     },
@@ -616,7 +616,7 @@
       "fr": "Sang de la Déchirure",
       "en": "Heartbreaking Blood",
       "es": "Sangre del Martirio",
-      "pt": "Runa Relíquia de Sangue do Talho"
+      "pt": "Sangue do Talho"
     },
     "rarity": "RELIC",
     "shardsByTier": {
@@ -626,7 +626,7 @@
           "fr": "Sang de la Déchirure",
           "en": "Heartbreaking Blood",
           "es": "Sangre del Martirio",
-          "pt": "Runa Relíquia de Sangue do Talho"
+          "pt": "Sangue do Talho"
         }
       }
     },
@@ -715,7 +715,7 @@
       "fr": "Santé de fer",
       "en": "Robust Health",
       "es": "Salud de hierro",
-      "pt": "Runa Épica de Saúde de Ferro"
+      "pt": "Saúde de Ferro"
     },
     "rarity": "EPIC",
     "shardsByTier": {
@@ -725,7 +725,7 @@
           "fr": "Santé de fer",
           "en": "Robust Health",
           "es": "Salud de hierro",
-          "pt": "Runa Épica de Saúde de Ferro"
+          "pt": "Saúde de Ferro"
         }
       }
     },
@@ -749,7 +749,7 @@
       "fr": "Science du placement",
       "en": "Positioning Knowledge",
       "es": "Ciencia del Posicionamiento",
-      "pt": "Runa Épica de Arte do Posicionamento"
+      "pt": "Arte do posicionamento"
     },
     "rarity": "EPIC",
     "shardsByTier": {
@@ -759,7 +759,7 @@
           "fr": "Science du placement",
           "en": "Positioning Knowledge",
           "es": "Ciencia del Posicionamiento",
-          "pt": "Runa Épica de Arte do Posicionamento"
+          "pt": "Arte do posicionamento"
         }
       }
     },
@@ -792,7 +792,7 @@
       "fr": "Anatomie",
       "en": "Anatomy",
       "es": "Anatomía",
-      "pt": "Runa Épica de Anatomia"
+      "pt": "Anatomia"
     },
     "rarity": "EPIC",
     "shardsByTier": {
@@ -802,7 +802,7 @@
           "fr": "Anatomie",
           "en": "Anatomy",
           "es": "Anatomía",
-          "pt": "Runa Épica de Anatomia"
+          "pt": "Anatomia"
         }
       }
     },
@@ -838,7 +838,7 @@
       "fr": "Brutalité",
       "en": "Brutality",
       "es": "Brutalidad",
-      "pt": "Runa Épica de Brutalidade"
+      "pt": "Brutalidade"
     },
     "rarity": "EPIC",
     "shardsByTier": {
@@ -848,7 +848,7 @@
           "fr": "Brutalité",
           "en": "Brutality",
           "es": "Brutalidad",
-          "pt": "Runa Épica de Brutalidade"
+          "pt": "Brutalidade"
         }
       }
     },
@@ -877,7 +877,7 @@
       "fr": "Force Herculéenne",
       "en": "Herculean Strength",
       "es": "Fuerza Hercúlea",
-      "pt": "Runa Épica de Força Hercúlea"
+      "pt": "Força Hercúlea"
     },
     "rarity": "EPIC",
     "shardsByTier": {
@@ -887,7 +887,7 @@
           "fr": "Force Herculéenne",
           "en": "Herculean Strength",
           "es": "Fuerza Hercúlea",
-          "pt": "Runa Épica de Força Hercúlea"
+          "pt": "Força Hercúlea"
         }
       }
     },
@@ -991,7 +991,7 @@
       "fr": "Aura de Flammes",
       "en": "Flame Aura",
       "es": "Aura de Llamas",
-      "pt": "Runa Relíquia de Aura de Chamas"
+      "pt": "Aura de Chamas"
     },
     "rarity": "RELIC",
     "shardsByTier": {
@@ -1001,7 +1001,7 @@
           "fr": "Aura de Flammes",
           "en": "Flame Aura",
           "es": "Aura de Llamas",
-          "pt": "Runa Relíquia de Aura de Chamas"
+          "pt": "Aura de Chamas"
         }
       }
     },
@@ -1014,7 +1014,7 @@
       "fr": "Garde levée",
       "en": "Guard Up",
       "es": "Guardia Levantada",
-      "pt": "Runa Relíquia de Guarda Baixada"
+      "pt": "Guarda Baixada"
     },
     "rarity": "RELIC",
     "shardsByTier": {
@@ -1024,7 +1024,7 @@
           "fr": "Garde levée",
           "en": "Guard Up",
           "es": "Guardia Levantada",
-          "pt": "Runa Relíquia de Guarda Baixada"
+          "pt": "Guarda Baixada"
         }
       }
     },

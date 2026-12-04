@@ -117,7 +117,6 @@ class FindClosestBuildFromInputScoringTest {
                 MASTERY_ELEMENTARY to 530,
                 MASTERY_ELEMENTARY_WATER to 530,
                 MASTERY_ELEMENTARY_FIRE to 530,
-                MASTERY_ELEMENTARY_THREE_RANDOM_ELEMENT to 123,
                 MASTERY_ELEMENTARY_TWO_RANDOM_ELEMENT to 170,
                 RESISTANCE_ELEMENTARY to 37,
                 RESISTANCE_ELEMENTARY_TWO_RANDOM_ELEMENT to 63,

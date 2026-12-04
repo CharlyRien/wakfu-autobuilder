@@ -7145,7 +7145,7 @@
       "fr": "Bombe collante",
       "en": "Sticky Bomb",
       "es": "Bomba Pegajosa",
-      "pt": "Bomba Ofuscante"
+      "pt": "Bomba Pegajosa"
     },
     "breedId": 13,
     "maxCastPerTurn": 1,
@@ -7175,7 +7175,7 @@
       "fr": "Croisement",
       "en": "Crosswise",
       "es": "Cruce",
-      "pt": "Tiro Cruzado"
+      "pt": "Cruzamento"
     },
     "breedId": 13,
     "maxCastPerTurn": 2,
@@ -7190,7 +7190,7 @@
       "fr": "Perforation",
       "en": "Perforation",
       "es": "Perforación",
-      "pt": "Tiro Penetrante"
+      "pt": "Perfuração"
     },
     "breedId": 13,
     "maxCastPerTurn": 1,
@@ -7235,7 +7235,7 @@
       "fr": "Balle plombante",
       "en": "Encumbering Shot",
       "es": "Bala Emplomada",
-      "pt": "Bomba Paralisante"
+      "pt": "Bola Pesada"
     },
     "breedId": 13,
     "maxCastPerTurn": 2,
@@ -7295,7 +7295,7 @@
       "fr": "Tricherie",
       "en": "Cheating",
       "es": "Trampa",
-      "pt": "Costelas Grelhadas"
+      "pt": "Trapaçaria"
     },
     "breedId": 13,
     "maxCastPerTurn": 2,
@@ -7310,7 +7310,7 @@
       "fr": "Espingole",
       "en": "Carbine",
       "es": "Arcabuz",
-      "pt": "Gancho"
+      "pt": "Carabina"
     },
     "breedId": 13,
     "maxCastPerTurn": 2,
@@ -7325,7 +7325,7 @@
       "fr": "Oblitération",
       "en": "Obliteration",
       "es": "Obliteración",
-      "pt": "Bomba Asfixiante"
+      "pt": "Obliteração"
     },
     "breedId": 13,
     "maxCastPerTurn": 1,
@@ -7370,7 +7370,7 @@
       "fr": "Grande évasion",
       "en": "Great Escape",
       "es": "Gran Evasión",
-      "pt": "Bugigangas Evoluídas"
+      "pt": "Grande Evasão"
     },
     "breedId": 13,
     "maxCastPerTurn": 0,
@@ -7445,7 +7445,7 @@
       "fr": "Lame rouillée",
       "en": "Rusty Blade",
       "es": "Hoja Oxidada",
-      "pt": "Mira Telescópica"
+      "pt": "Lâmina Enferrujada"
     },
     "breedId": 13,
     "maxCastPerTurn": 0,
@@ -7460,7 +7460,7 @@
       "fr": "Maître des lames",
       "en": "Blade Master",
       "es": "Maestro de las Hojas",
-      "pt": "Mestre Ladino"
+      "pt": "Mestre das Lâminas"
     },
     "breedId": 13,
     "maxCastPerTurn": 0,
@@ -7475,7 +7475,7 @@
       "fr": "Mur de poudre",
       "en": "Powder Wall",
       "es": "Pared de Pólvora",
-      "pt": "K-Boom"
+      "pt": "Muro de Pólvora"
     },
     "breedId": 13,
     "maxCastPerTurn": 0,
@@ -7535,7 +7535,7 @@
       "fr": "Evanescence",
       "en": "Evanescence",
       "es": "Evanescencia",
-      "pt": "Muro de Pólvora"
+      "pt": "Evanescência"
     },
     "breedId": 13,
     "maxCastPerTurn": 0,
@@ -7550,7 +7550,7 @@
       "fr": "Grappin",
       "en": "Claw",
       "es": "Gancho",
-      "pt": "Ladinobot"
+      "pt": "Gancho"
     },
     "breedId": 13,
     "maxCastPerTurn": 2,
@@ -7565,7 +7565,7 @@
       "fr": "Aimant",
       "en": "Magnet",
       "es": "Imán",
-      "pt": "Dinamite"
+      "pt": "Ímã"
     },
     "breedId": 13,
     "maxCastPerTurn": 1,
