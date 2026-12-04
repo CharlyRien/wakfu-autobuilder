@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.20.0](https://github.com/CharlyRien/wakfu-autobuilder/compare/wakfu-autobuilder-1.19.0...wakfu-autobuilder-1.20.0) (2026-12-04)
+
+
+### Features
+
+* game data updated to Wakfu 1.94 ([#293](https://github.com/CharlyRien/wakfu-autobuilder/issues/293)) ([9da3e3e](https://github.com/CharlyRien/wakfu-autobuilder/commit/9da3e3e520dbb084f1ef7f23db709aebdab39393))
+
 ## [1.19.0](https://github.com/CharlyRien/wakfu-autobuilder/compare/wakfu-autobuilder-1.18.1...wakfu-autobuilder-1.19.0) (2026-11-20)
 
 
