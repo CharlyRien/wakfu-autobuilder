@@ -85,22 +85,33 @@ class DofusPourpreLevelScalingTest {
     }
 
     @Test
-    fun `domination compares the resolved stats, so Dofushu no longer evicts the Pourpre`() {
+    fun `domination compares the resolved stats`() {
         val dofushu = WakfuBestBuildFinderAlgorithm.equipments.single { it.equipmentId == dofushuId }
+        // Dofushu as it was up to 1.93: its 306 mastery was "on three random elements", a line the Pourpre lacks.
+        val dofushu193 =
+            dofushu.copy(
+                characteristics =
+                    dofushu.characteristics - Characteristic.MASTERY_ELEMENTARY +
+                        (Characteristic.MASTERY_ELEMENTARY_THREE_RANDOM_ELEMENT to dofushu.characteristics.getValue(Characteristic.MASTERY_ELEMENTARY))
+            )
         for (level in listOf(230, 245)) {
             val p = params(level)
             val shape = requireNotNull(dominationShape(p, emptyList())) { "most-masteries domination is on" }
 
-            fun keptBesideDofushu(pourpre: Equipment) = pourpre in filterDominatedPool(mapOf(ItemType.EMBLEM to listOf(dofushu, pourpre)), shape).getValue(ItemType.EMBLEM)
+            fun kept(
+                pourpre: Equipment,
+                beside: Equipment,
+            ) = pourpre in filterDominatedPool(mapOf(ItemType.EMBLEM to listOf(beside, pourpre)), shape).getValue(ItemType.EMBLEM)
 
-            // The unresolved item (1 AP, 3 crit) is beaten by Dofushu (1 AP, 6 crit, 444 HP, 306 mastery on three random
-            // elements) on every stat: the eviction the investigation measured.
-            assertThat(keptBesideDofushu(catalogPourpre)).describedAs("level $level, unresolved").isFalse()
-            // +level Elemental Mastery is a line Dofushu lacks: not dominated.
-            assertThat(keptBesideDofushu(catalogPourpre.atLevel(level))).describedAs("level $level, resolved").isTrue()
-            // And the production pool keeps it.
-            val kept = filterDominatedPool(WakfuBestBuildFinderAlgorithm.poolFor(p), shape)
-            assertThat(kept.pourpre()).describedAs("level $level, production pool").isEqualTo(catalogPourpre.atLevel(level))
+            // The unresolved item (1 AP, 3 crit) is beaten by the 1.93 Dofushu (1 AP, 6 crit, 444 HP, 306 mastery on three
+            // random elements) on every stat: the eviction the investigation measured.
+            assertThat(kept(catalogPourpre, dofushu193)).describedAs("level $level, unresolved").isFalse()
+            // +level Elemental Mastery is a line the 1.93 Dofushu lacks: not dominated.
+            assertThat(kept(catalogPourpre.atLevel(level), dofushu193)).describedAs("level $level, resolved").isTrue()
+            // Since 1.94 Dofushu's 306 is plain Elemental Mastery, above the Pourpre's (its level, at most 245): side by side,
+            // Dofushu beats it on every stat. (The production pool may still keep it: a stat gate elsewhere in the pool can pin
+            // a stat they differ on, and keeping an item is always sound.)
+            assertThat(kept(catalogPourpre.atLevel(level), dofushu)).describedAs("level $level, 1.94 Dofushu").isFalse()
         }
     }
 
@@ -123,8 +134,9 @@ class DofusPourpreLevelScalingTest {
 
     /**
      * The investigation's numbers on the deterministic protocol (1 worker, fixed seed, interleaved search): forcing the
-     * Pourpre at level 245 scores 7 772 = (3 289 distance + 3 532 fire + its 245) × 1.10 DI, against 7 503 with the unresolved
-     * item. The free optimum is 7 860 either way (the `manual numbers` harness), so forcing it costs 1.1 % instead of 4.5 %.
+     * Pourpre at level 245 scored 7 772 = (3 289 distance + 3 532 fire + its 245) × 1.10 DI on the 1.93 data, against 7 503 with
+     * the unresolved item; the free optimum was 7 860 either way (the `manual numbers` harness). On the 1.94 data (every "mastery
+     * on three elements" line became plain Elemental Mastery, which feeds fire): 8 155 resolved, 7 885 unresolved.
      */
     @Test
     fun `forcing the Pourpre at level 245 now credits its Elemental Mastery`() {
@@ -133,12 +145,12 @@ class DofusPourpreLevelScalingTest {
         val resolved = solveHardLeg(forced, pool)
         assertThat(resolved.isOptimal).isTrue()
         assertThat(resolved.individual.equipments.map { it.equipmentId }).contains(pourpreId)
-        assertThat(resolved.matchPercentage).isEqualByComparingTo(BigDecimal(7_772))
+        assertThat(resolved.matchPercentage).isEqualByComparingTo(BigDecimal(8_155))
 
         // The same request on the unresolved item: the pre-fix optimum.
         val unresolved = solveHardLeg(forced, pool + (ItemType.EMBLEM to listOf(catalogPourpre)))
         assertThat(unresolved.isOptimal).isTrue()
-        assertThat(unresolved.matchPercentage).isEqualByComparingTo(BigDecimal(7_503))
+        assertThat(unresolved.matchPercentage).isEqualByComparingTo(BigDecimal(7_885))
     }
 
     /**

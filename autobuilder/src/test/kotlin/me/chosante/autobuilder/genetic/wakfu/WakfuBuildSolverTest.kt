@@ -44,7 +44,7 @@ class WakfuBuildSolverTest {
         // deterministic and version-pinned (by BOTH WakfuData.VERSION and WakfuBuildSolver.CERTIFIER_VERSION).
         // A data bump regenerates the pool, or a certifier change reshapes the bound ⇒ the ledger shifts ⇒ the
         // nightly test fails loudly (naming this version vs the current one); re-bank intentionally.
-        const val LVL245_LEDGER_ORACLE_VERSION = "1.93.1.62" // banked for the 1.93 data bump (v38); re-banked for B1 (v49)
+        const val LVL245_LEDGER_ORACLE_VERSION = "1.94.3.65" // re-banked for the 1.94 data bump (CERTIFIER_VERSION 64)
 
         // The lvl-245 max-damage optimum (runes + subs, full EPIC pool) PROVEN on the 1.93.1.62 data under the item equip
         // conditions (CERTIFIER_VERSION 57): the search (det 120) reached 15,856,320, the certificate bounded it within
@@ -55,7 +55,10 @@ class WakfuBuildSolverTest {
         // 1.92.1.58 pre-stacking proven optimum 16,909,590.)
         // CERTIFIER_VERSION 60: Brûlure III + I reaches level 4 (+16% fire DI instead of +12%). The search plus
         // certificate/E8 rescue proves 17,698,920 (+348,600 / +2.009% over v59); no oracle decreases.
-        const val LVL245_PROVEN_OPTIMUM = 17_698_920L
+        // 1.94.3.65 data (CERTIFIER_VERSION 64): every "mastery on three random elements" line became plain Elemental
+        // Mastery, which feeds fire in full. The search (det 120) fell short and the E8 construct rescue proved 18,201,900
+        // (+2.84 % over 1.93).
+        const val LVL245_PROVEN_OPTIMUM = 18_201_900L
 
         // The lvl-245 tier-1 FAST certificate ledger for the production shape (runes + subs, full EPIC pool):
         // AP cell → the sound per-cell upper bound the two-tier orchestrator uses to ELIMINATE cells. This is
@@ -89,27 +92,31 @@ class WakfuBuildSolverTest {
         // CERTIFIER_VERSION 60: partial-cap and conditional marginal choices raise cells 2–16 by 1.041–1.758%.
         // Cells 0, 1 and 17–20 remain closed; the floor ledger stays identical. Tier-t base values and the
         // equipment pool are unchanged. See docs/SUBLIMATION_STACKING_PLAN.md §11 for every old/new cell.
+        // The 1.94.3.65 data bump (three-element mastery → Elemental Mastery) RAISED cells 2–16 by 2.0–3.9 % (max cell 16:
+        // 17_773_620 → 18_226_800); cells 0, 1 and 17–20 stay closed. 1.93.1.62 bank for cells 2–16: 2_417_100 /
+        // 4_043_480 / 5_063_850 / 6_688_930 / 8_390_760 / 9_357_870 / 10_900_480 / 12_465_600 / 13_288_640 / 14_597_190 /
+        // 15_093_195 / 16_265_925 / 16_608_960 / 17_404_000 / 17_773_620.
         // Re-bank from `WAKFU_MAX_DAMAGE_CERT_LEDGER=1 …_LEVEL=245 …_INCUMBENT=99999999999999` on the manual
         // `certifyLedger end-to-end` test (a huge incumbent eliminates every cell ⇒ pure fast tier, ~80 s).
         val LVL245_FAST_LEDGER_ORACLE =
             mapOf(
                 0 to 0L,
                 1 to 0L,
-                2 to 2_417_100L,
-                3 to 4_043_480L,
-                4 to 5_063_850L,
-                5 to 6_688_930L,
-                6 to 8_390_760L,
-                7 to 9_357_870L,
-                8 to 10_900_480L,
-                9 to 12_465_600L,
-                10 to 13_288_640L,
-                11 to 14_597_190L,
-                12 to 15_093_195L,
-                13 to 16_265_925L,
-                14 to 16_608_960L,
-                15 to 17_404_000L,
-                16 to 17_773_620L,
+                2 to 2_472_300L,
+                3 to 4_133_640L,
+                4 to 5_218_125L,
+                5 to 6_906_180L,
+                6 to 8_662_220L,
+                7 to 9_661_185L,
+                8 to 11_247_360L,
+                9 to 12_799_290L,
+                10 to 13_653_190L,
+                11 to 15_076_860L,
+                12 to 15_685_085L,
+                13 to 16_718_275L,
+                14 to 16_948_410L,
+                15 to 18_061_875L,
+                16 to 18_226_800L,
                 17 to 0L,
                 18 to 0L,
                 19 to 0L,

@@ -3189,7 +3189,7 @@
     },
     "description": {
       "fr": "Le Sacrieur attire une cible sur une grande distance et génère de l'armure. S'il est berserk, il inflige des dommages aux ennemis au lieu de générer de l'armure.",
-      "en": "Attracts a target towards the Sacrier from far away.",
+      "en": "Attracts a target towards the Sacrier from far away and generates armor. In the berserk state, the spell inflicts some damage when cast on an enemy instead of generating armor.",
       "es": "El sacrógrito atrae a un objetivo en una gran distancia y genera armadura. Si está Berserker, inflige daños a los enemigos en lugar de generar armadura.",
       "pt": "O Sacrier atrai um alvo a uma grande distância e gera Armadura. Em Berserk, ele inflige danos aos inimigos em vez de gerar Armadura."
     }
@@ -3339,7 +3339,7 @@
     },
     "description": {
       "fr": "Le Sacrieur échange de position avec la cible, génère de l'armure, puis la cible est retournée vers le Sacrieur. En berserk, le sort inflige également des dommages aux ennemis au lieu de générer de l'armure.",
-      "en": "The caster switches places with their target and inflicts some damage on it.",
+      "en": "The caster switches places with their target, generating armor, then the target is turned towards the Sacrier. In the berserk state, the spell inflicts some damage when cast on an enemy instead of generating armor.",
       "es": "El sacrógrito intercambia posición con el objetivo, genera armadura y, luego, el objetivo vuelve hacia el sacrógrito. En Berserker, el hechizo inflige también daños a los enemigos en lugar de generar armadura.",
       "pt": "O Sacrier troca de lugar com o alvo, gera Armadura, em seguida, o alvo é virado em direção ao Sacrier. Em Berserk, o feitiço também inflige danos aos inimigos em vez de gerar Armadura."
     }
@@ -3354,7 +3354,7 @@
     },
     "description": {
       "fr": "Le Sacrieur applique un effet aux ennemis dans la zone ciblée, qui subissent des dommages lorsque le Sacrieur les déplace ensuite. En berserk, le sort inflige des dommages supplémentaires au lancement.",
-      "en": "This spell applies a state that triggers on the Sacrier's movement effects: When the Sacrier moves a target other than themself, damage is inflicted on the target. If the Sacrier is bearing the state, the Sacrier gains Armor and HP each time a target other than themself is moved.",
+      "en": "The Sacrier applies a state to enemies in the target area. Enemies will suffer damage when the Sacrier moves them with a positioning spell. In the Berserk state, the Sacrier deals additional damage with this spell.",
       "es": "El sacrógrito aplica un efecto a los enemigos en la zona objetivo, que sufren daños cuando el sacrógrito los desplaza después. En Berserker, el hechizo inflige daños adicionales en el lanzamiento.",
       "pt": "O Sacrier aplica um efeito aos inimigos na zona visada, os quais sofrem danos quando o Sacrier os desloca em seguida. Em Berserk, o feitiço inflige danos adicionais quando é lançado."
     }
@@ -3668,10 +3668,10 @@
       "pt": "Ácido Lático"
     },
     "description": {
-      "fr": "Inflige des dommages Terre en zone. Si le Pandawa porte un combattant ou son tonneau, le sort coûte 1 PA de moins et le Pandawa jette la cible sur la case avant d'infliger des dommages.",
-      "en": "Inflicts Earth damage in an area of effect. If the Pandawa is carrying a fighter or their barrel, the spell costs 1 AP less, and the Pandawa throws the target onto the cell before inflicting damage.",
-      "es": "Inflige daños de tierra en zona. Si el pandawa porta a un luchador o su tonel, el hechizo cuesta 1 PA menos y el pandawa lanza al objetivo a la casilla antes de infligir daños.",
-      "pt": "Inflige danos de Terra em zona. Se o Pandawa estiver carregando um combatente ou o seu Barril, o feitiço custa 1 PA a menos e o Pandawa atira o alvo na célula antes de infligir danos."
+      "fr": "Inflige des dommages Terre en zone. Si le Pandawa porte un combattant ou son tonneau, le sort coûte 1 PA de moins et le Pandawa jette la cible sur la case avant d'infliger des dommages. Plus le Pandawa a de PM restants, plus les effets du sort sont efficaces.",
+      "en": "Inflicts Earth damage in an area of effect. If the Pandawa is carrying a fighter or their barrel, the spell costs 1 AP less, and the Pandawa throws the target onto the cell before inflicting damage. The more MP the Pandawa has remaining, the more effective the spell's effects are.",
+      "es": "Inflige daños de tierra en zona. Si el pandawa porta a un luchador o su tonel, el hechizo cuesta 1 PA menos y el pandawa lanza al objetivo a la casilla antes de infligir daños. Cuantos más PM restantes tenga el pandawa, más eficaces son los efectos del hechizo.",
+      "pt": "Inflige danos de Terra em zona. Se o Pandawa estiver carregando um combatente ou o seu Barril, o feitiço custa 1 PA a menos e o Pandawa atira o alvo na célula antes de infligir danos. Quanto mais PM restantes o Pandawa tiver, mais eficazes serão os efeitos do feitiço."
     }
   },
   {
@@ -3743,10 +3743,10 @@
       "pt": "Happy Hour"
     },
     "description": {
-      "fr": "Permet au Pandawa de réduire le coût de ses sorts neutres. Lancé sur un tonneau, les alliés à proximité voient leur PA et leurs dommages augmenter pour 1 tour.",
-      "en": "Allows the Pandawa to reduce the cost of their neutral spells. Cast on a barrel, the AP and damage of nearby allies increase for 1 turn.",
+      "fr": "Permet au Pandawa de réduire le coût de ses sorts neutres. Lancé sur un tonneau, les alliés à proximité voient leurs PA et leurs dommages augmenter pour 1 tour.",
+      "en": "Allows the Pandawa to reduce the cost of their neutral spells. When cast on a barrel, the AP and damage of nearby allies increase for 1 turn.",
       "es": "Permite al pandawa reducir el coste de sus hechizos neutrales. Si se lanza a un tonel, los aliados cercanos aumentan sus PA y sus daños durante 1 turno.",
-      "pt": "Permite ao Pandawa reduzir o custo de seus feitiços neutros. Quando lançado em um Barril, os aliados próximos veem seus PA e danos aumentarem durante 1 turno."
+      "pt": "Permite ao Pandawa reduzir o custo de seus feitiços neutros. Quando lançado em um Barril, os aliados próximos veem seus PA e danos aumentarem por 1 turno."
     }
   },
   {
@@ -3791,7 +3791,7 @@
       "fr": "Le Roublard inflige des dommages Feu en zone. S'il cible directement une bombe, la zone d'effet est augmentée et les cibles autour de la bombe sont attirées à son contact.",
       "en": "The Rogue inflicts Fire damage in an area of effect. If they directly target a bomb, the area of effect is increased, and the targets around the bomb are attracted adjacent to it.",
       "es": "El tymador inflige daños de fuego en zona. Si selecciona directamente una bomba, la zona de efecto aumenta y los objetivos alrededor de la bomba son atraídos hasta su contacto.",
-      "pt": "O Ladino inflige danos de Fogo na zona. Se ele visar diretamente uma bomba, a zona de efeito aumenta e os alvos ao redor dela são atraídos em contato com ele."
+      "pt": "O Ladino inflige danos de Fogo na zona. Se ele visar diretamente uma bomba, a zona de efeito aumenta e os alvos ao redor dela são atraídos em contato com ela."
     }
   },
   {
@@ -3800,13 +3800,13 @@
       "fr": "Bombe collante",
       "en": "Sticky Bomb",
       "es": "Bomba Pegajosa",
-      "pt": "Bomba Ofuscante"
+      "pt": "Bomba Pegajosa"
     },
     "description": {
       "fr": "Pose une bombe collante sur la cible. Lorsque la cible meurt ou que trois tours passent, une explosion se déclenche autour de la cible. Si la cible est une bombe, elle est stabilisée (ne peut plus être déplacée) et explose si elle subit des dommages.",
       "en": "Places a sticky bomb on the target. When the target dies or three turns go by, an explosion is triggered around the target. If the target is a bomb, it is stabilized (can no longer be moved) and explodes if it suffers damage.",
       "es": "Coloca una bomba pegajosa sobre el objetivo. Cuando el objetivo muere o pasan tres turnos, se produce una explosión alrededor del objetivo. Si el objetivo es una bomba, esta se estabiliza (no se puede volver a desplazar) y explota si sufre daños.",
-      "pt": "Coloca uma bomba no campo de batalha para deixar os adversários com os olhos arregalados de espanto! Quando explode, ela inflige danos e retira alcance."
+      "pt": "Coloca uma Bomba Pegajosa no alvo. Ocorre uma explosão em volta do alvo após três turnos ou após a morte dele. Se o alvo for uma bomba, ela fica estabilizada (não pode ser deslocada) e explode se sofrer danos."
     }
   },
   {
@@ -3818,10 +3818,10 @@
       "pt": "Execução"
     },
     "description": {
-      "fr": "Retire des résistances élémentaires à la cible avant de lui infliger des dommages Feu. Si le Roublard tue la cible pendant son tour, il regagne de la Poudre et des PA.",
-      "en": "Removes elemental resistances from the target before inflicting Fire damage on it. If the Rogue kills the target during their turn, they regain Powder and AP.",
-      "es": "Retira resistencias elementales al objetivo y le inflige daños de fuego. Si el tymador mata al objetivo durante su turno, recobra polvo y PA.",
-      "pt": "Remove resistências elementares do alvo antes de lhe infligir danos de Fogo. Se o Ladino matar o alvo durante o seu turno, ele recupera Pólvora e PA."
+      "fr": "Retire des résistances élémentaires à la cible avant de lui infliger des dommages Feu. Si le Roublard tue la cible pendant son tour, il regagne des PA.",
+      "en": "Removes elemental resistances from the target before inflicting Fire damage on it. If the Rogue kills the target during their turn, they regain some AP.",
+      "es": "Retira resistencias elementales al objetivo y le inflige daños de fuego. Si el tymador mata al objetivo durante su turno, recupera PA.",
+      "pt": "Remove resistências elementares do alvo antes de lhe infligir danos de Fogo. Se o Ladino matar o alvo durante o seu turno, ele recupera PA."
     }
   },
   {
@@ -3830,13 +3830,13 @@
       "fr": "Croisement",
       "en": "Crosswise",
       "es": "Cruce",
-      "pt": "Tiro Cruzado"
+      "pt": "Cruzamento"
     },
     "description": {
       "fr": "Ce tir ne se lance qu'en diagonale mais à très longue portée. Il a pour objectif d'atteindre des cibles placées dans des angles morts pour en faire des cibles mortes.\\nLes bombes alignées avec la cible sont attirées vers le point d'impact.",
       "en": "This shot can only be cast on the diagonal, but has very long range. It's ideal for those hard-to-reach places and can turn blind spots into dead targets.\\nBombs aligned with the target are pulled toward the point of impact.",
       "es": "Este tiro solo se lanza en diagonal, pero desde muy larga distancia. Es capaz de alcanzar a los objetivos situados en los ángulos muertos para convertirlos en objetivos muertos.\\nLas bombas en línea con el objetivo son atraídas hacia el punto de impacto.",
-      "pt": "Este tiro só pode ser lançado em diagonal, mas é de longo alcance. Ele tem como objetivo alcançar alvos que se encontram em ângulos mortos para transformá-los em alvos mortos."
+      "pt": "Este tiro só pode ser lançado em diagonal, mas é de longo alcance. Ele tem como objetivo alcançar alvos que se encontram em ângulos mortos para transformá-los em alvos mortos.\\nAs bombas alinhadas com o alvo são atraídas em direção ao ponto de impacto."
     }
   },
   {
@@ -3845,13 +3845,13 @@
       "fr": "Perforation",
       "en": "Perforation",
       "es": "Perforación",
-      "pt": "Tiro Penetrante"
+      "pt": "Perfuração"
     },
     "description": {
-      "fr": "Inflige des dommages importants en zone. Des dommages supplémentaires sont infligés sur l'Armure des cibles.",
-      "en": "Inflicts major damage in an area of effect. Additional damage is inflicted on the targets' Armor.",
-      "es": "Inflige daños importantes en zona. Se infligen daños adicionales en la armadura de los objetivos.",
-      "pt": "Inflige danos consideráveis em zona. Danos adicionais são infligidos na Armadura dos alvos."
+      "fr": "Inflige des dommages supplémentaires sur l'Armure des cibles. Chaque cible touchée propage l'effet derrière elle.",
+      "en": "Inflicts additional damage on the targets' Armor. Each target that is hit spreads the effect behind it.",
+      "es": "Inflige daños adicionales en la armadura de los objetivos. Cada objetivo alcanzado propaga el efecto tras de sí.",
+      "pt": "Inflige danos adicionais sobre a armadura dos alvos. Cada alvo atingido propaga o efeito para trás dele."
     }
   },
   {
@@ -3866,7 +3866,7 @@
       "fr": "Tout en s'éloignant, le Roublard assène un bon coup de Mitraille dans les entrailles des fous qui seraient dans sa ligne de mire. Si le sort est lancé sur une bombe, elle est téléportée 2 cases plus loin. Si la case est occupée, la bombe échange de position avec la cible.",
       "en": "While keeping their distance, the Rogue can mow down anyone foolish enough to get in their crosshairs. If the spell is cast on a bomb, it is teleported 2 cells farther. If the cell is occupied, the bomb switches places with the target.",
       "es": "El tymador, mientras se aleja, propina un buen golpe de metralla en las entrañas de aquellos insensatos que estén en su línea de visión. Si se lanza el hechizo sobre una bomba, esta se teletransporta 2 casillas más lejos. Si la casilla está ocupada, la bomba intercambia posición con el objetivo.",
-      "pt": "Ao mesmo tempo em que se afasta, o Ladino desfere um bom tiro de Metralha nas entranhas dos loucos que estiverem em sua mira."
+      "pt": "Ao mesmo tempo em que se afasta, o Ladino desfere um bom tiro de Metralha nas entranhas dos loucos que estiverem em sua mira. Se o feitiço for lançado em uma bomba, ela é teletransportada para 2 células mais longe. Se a célula estiver ocupada, a bomba troca de lugar com o alvo."
     }
   },
   {
@@ -3890,7 +3890,7 @@
       "fr": "Balle plombante",
       "en": "Encumbering Shot",
       "es": "Bala Emplomada",
-      "pt": "Bomba Paralisante"
+      "pt": "Bola Pesada"
     },
     "description": {
       "fr": "Ce sort retire des PM à la cible du Roublard. Si le sort est lancé sur une bombe, les effets sont joués en ligne.",
@@ -3926,7 +3926,7 @@
       "fr": "Le Roublard peut charger son Pulsar pour faire des dommages dévastateurs.",
       "en": "The Rogue can charge their Pulsar to deal devastating damage.",
       "es": "El tymador puede cargar Púlsar para causar daños devastadores.",
-      "pt": "Com este disparo, seus adversários ficarão vermelhos de raiva. Se for bem ajustado, é devastador. Os danos de Pulsar aumentam com os combos das bombas em sua zona de efeito."
+      "pt": "O Ladino pode carregar seu Pulsar para causar danos devastadores."
     }
   },
   {
@@ -3938,10 +3938,10 @@
       "pt": "Golpe Rápido"
     },
     "description": {
-      "fr": "Le Roublard inflige des dommages air et gagne 1 PM. Si le sort est lancé sur une bombe, celle-ci perd un niveau et le Roublard regagne 1 Poudre.",
-      "en": "The Rogue inflicts Air damage and gains 1 MP. If the spell is cast on a bomb, the bomb loses a level, and the Rogue regains 1 Powder.",
-      "es": "El tymador inflige daños de aire y gana 1 PM. Si el hechizo se lanza a una bomba, esta pierde un nivel y el tymador recobra 1 de Polvo.",
-      "pt": "O Ladino inflige danos de ar e ganha 1 PM. Se o feitiço for lançado em uma bomba, ela perde um nível e o Ladino recupera 1 Pólvora."
+      "fr": "Le Roublard inflige des dommages air et gagne 1 PM. Si le sort est lancé sur une bombe, celle-ci gagne un niveau.",
+      "en": "The Rogue inflicts Air damage and gains 1 MP. If the spell is cast on a bomb, the bomb gains a level.",
+      "es": "El tymador inflige daños de aire y gana 1 PM. Si el hechizo se lanza a una bomba, esta gana un nivel.",
+      "pt": "O Ladino inflige danos de ar e ganha 1 PM. Se o feitiço for lançado em uma bomba, ela ganha um nível."
     }
   },
   {
@@ -3950,13 +3950,13 @@
       "fr": "Tricherie",
       "en": "Cheating",
       "es": "Trampa",
-      "pt": "Costelas Grelhadas"
+      "pt": "Trapaçaria"
     },
     "description": {
       "fr": "Le Roublard vole de la vie à sa cible. Si le sort est lancé sur une bombe, le Roublard échange de position avec.",
       "en": "The Rogue steals health from the target. If the spell is cast on a bomb, the Rogue switches places with it.",
       "es": "El tymador roba vida a su objetivo. Si el hechizo se lanza sobre una bomba, el tymador intercambia de posición con ella.",
-      "pt": "Com este feitiço, o Ladino realizará um ataque habilidoso e sanguinário que, apesar do nome, a vítima pode não gostar muito."
+      "pt": "O Ladino rouba vida do alvo. Se o feitiço for lançado em uma bomba, o Ladino troca de lugar com ela."
     }
   },
   {
@@ -3965,13 +3965,13 @@
       "fr": "Espingole",
       "en": "Carbine",
       "es": "Arcabuz",
-      "pt": "Gancho"
+      "pt": "Carabina"
     },
     "description": {
       "fr": "Ce tir rebondit d'un ennemi à l'autre, infligeant de plus en plus de dommages. Les bombes du Roublard sont concernées par les rebonds, mais ne subissent pas de dommages.",
       "en": "This shot rebounds from one enemy to another, inflicting more and more damage. The Rogue's bombs are included in the rebounds, but do not take damage from them.",
       "es": "Este tiro rebota de un enemigo a otro, infligiendo cada vez más daño. Los rebotes afectan a las bombas del tymador, pero no sufren daños.",
-      "pt": "Não há dúvidas, o Gancho Flamejante é diabolicamente infernal!\\n- Menino do inferno"
+      "pt": "Este disparo ricocheteia de inimigo em inimigo, infligindo cada vez mais danos. As bombas do Ladino são afetadas pelos ricochetes, mas não sofrem danos."
     }
   },
   {
@@ -3980,7 +3980,7 @@
       "fr": "Oblitération",
       "en": "Obliteration",
       "es": "Obliteración",
-      "pt": "Bomba Asfixiante"
+      "pt": "Obliteração"
     },
     "description": {
       "fr": "Inflige des dommages air à la cible. Les dommages sont augmentés après avoir fait exploser des bombes. Ce bonus dépend du niveau total des bombes explosées depuis la dernière utilisation.",
@@ -4031,7 +4031,7 @@
       "fr": "Le Roublard attrape la bombe la plus proche de lui, dans la même ligne ou diagonale, pour la déplacer sur la case ciblée. Si le sort est lancé sur une bombe ou sur lui-même, les cibles autour sont repoussées d'une case.",
       "en": "The Rogue grabs the closest bomb, in the same line or diagonally, and moves it to the targeted cell. If the spell is cast on a bomb or the caster, nearby targets are pushed back 1 cell.",
       "es": "El tymador toma la bomba más próxima a él, en la misma línea o en diagonal, para desplazarla a la casilla objetivo. Si lanza el hechizo sobre una bomba o sobre sí mismo, los objetivos de alrededor son empujados una casilla.",
-      "pt": "O Ladino arremessa uma de suas bombas um pouco mais longe. Necessita de uma bomba no corpo a corpo do Ladino na mesma fileira ou na mesma diagonal que você visar."
+      "pt": "O Ladino pega a bomba mais próxima dele, na mesma fileira ou em diagonal, e a move para a célula visada. Se o feitiço for lançado em uma bomba ou nele mesmo, os alvos ao redor são afastados em uma célula."
     }
   },
   {
@@ -4040,13 +4040,13 @@
       "fr": "Evanescence",
       "en": "Evanescence",
       "es": "Evanescencia",
-      "pt": "Muro de Pólvora"
+      "pt": "Evanescência"
     },
     "description": {
       "fr": "Le Roublard se sert d'une bombe comme pivot pour se téléporter de l'autre côté.",
       "en": "The Rogue uses a bomb as a pivot to teleport to the other side.",
       "es": "El tymador usa una bomba como pivote para teletransportarse al otro lado.",
-      "pt": "Um Muro de Pólvora se forma entre todas as bombas presentes no terreno, infligindo enormes danos a quem tiver o azar de começar seu turno em cima dele."
+      "pt": "O Ladino utiliza uma bomba como pivô para se teletransportar para o outro lado."
     }
   },
   {
@@ -4055,13 +4055,13 @@
       "fr": "Grappin",
       "en": "Claw",
       "es": "Gancho",
-      "pt": "Ladinobot"
+      "pt": "Gancho"
     },
     "description": {
       "fr": "En fuyard, le Roublard utilise son grappin pour se rapprocher d'un combattant. En fourbe, il attire sa cible puis passe dans son dos.",
       "en": "In Runaway mode, the Rogue uses their claw to get close to a fighter. In Sneaky mode, the Rogue attracts the target, then moves behind them.",
       "es": "En Huidizo, el tymador utiliza su gancho para acercarse a un luchador. En Ruin, atrae a su objetivo luego pasa a su espalda.",
-      "pt": "O Ladinobot é uma ferramenta engenhosa que o Ladino pode controlar para gerenciar melhor suas bombas e mover alvos."
+      "pt": "No modo Escapista, o Ladino utiliza seu gancho para se aproximar de um combatente. No modo Perfídia, ele atrai o alvo e vai para trás dele."
     }
   },
   {
@@ -4070,13 +4070,13 @@
       "fr": "Aimant",
       "en": "Magnet",
       "es": "Imán",
-      "pt": "Dinamite"
+      "pt": "Ímã"
     },
     "description": {
       "fr": "Ce sort doit cibler une bombe du Roublard. Il attire de deux cases tous les combattants alignés, sans limites de distance.",
       "en": "This spell must target one of the Rogue's bombs. It pulls all aligned fighters 2 cells closer, with no distance limit.",
       "es": "Este hechizo debe seleccionar una bomba del tymador. Atrae dos casillas a todos los combatientes alineados, sin límite de distancia.",
-      "pt": "Atenção, vai tudo voar pelos ares, proteja-se!"
+      "pt": "Este feitiço precisa visar uma bomba do Ladino. Ele atrai em 2 células todos os combatentes alinhados, sem limite de distância."
     }
   },
   {

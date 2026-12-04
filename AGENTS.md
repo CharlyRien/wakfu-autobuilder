@@ -290,7 +290,7 @@ certificate reads from an item (CERTIFIER_VERSION 53 audit, `docs/perf-review-ba
 - equip conditions (see below): an item another pool item REQUIRES is never evicted, and `A`'s required items and
   conflict partners must be subsets of `B`'s; `A`'s stat gates ⊆ `B`'s, and a swap never moves a gated out-of-combat total the
   wrong way (`≤` on upper-gated stats, `≥` on lower-gated ones). Only gates that CAN fail count (`DominationShape.gateCanFail`,
-  the model's own `holdsOnEvery` test through the shared `outOfCombatSheetReach`: the 89 `critical hit > −10` gates are no
+  the model's own `holdsOnEvery` test through the shared `outOfCombatSheetReach`: the 90 `critical hit > −10` gates are no
   gates), and only the gates of items that SURVIVE constrain the other slots — a least fixpoint over the gate sources
   (`filterDominatedPool` / `dominationPass`, soundness argument in its KDoc; CERTIFIER_VERSION 58).
 
@@ -316,14 +316,14 @@ re-checks the whole equipped set, so every rule is a rule on the FINAL build. Th
   (`False`): static pool filters (`isWearableBy`), and forced off in the CP-SAT model too (`x = 0` in
   `addEquipConditionConstraints`), so a raw pool — the lvl-245 oracle's, a research harness's — never returns another
   class's item. A character of class `UNKNOWN` (CLI without `--class`) wears no class item.
-- **STAT GATES** (`GetCharac("RANGE") <= 3`, `GetCharacMax("AP") <= 11`, `GetCharac("FEROCITY") > -10` on 89 items, lock /
-  dodge / block / WP / willpower / distance-mastery bands — 149 items): read on the build's **OUT-OF-COMBAT** sheet, as the game
+- **STAT GATES** (`GetCharac("RANGE") <= 3`, `GetCharacMax("AP") <= 11`, `GetCharac("FEROCITY") > -10` on 90 items, lock /
+  dodge / block / WP / willpower / distance-mastery bands — 150 items): read on the build's **OUT-OF-COMBAT** sheet, as the game
   does (it re-checks them on the equipped set and shows a failing item red, inactive): base + every item — the gated item's own
   line included — + the skills' fixed lines + runes + PERMANENT sublimation effects (`appliesBeforeCombat`, never scenario-gated:
   Visibilité's +1 range counts, Abandon's in-combat range does not) + the selected passives' flat stats. AP / MP / WP fold their
   MAX_* lines in, so `GetCharacMax` (`ItemStatGate.max`) reads the same total: out of combat a pool is full. CP-SAT:
   `x_item ⇒ outOfCombatStat(stat) <op> value`, reified (`StatBuilder.applyItemStatGates`, called from `applyOutOfCombatCaps`, so
-  every model variant has it); a gate the stat's reach — narrowed by the out-of-combat caps — always meets adds nothing: the 89
+  every model variant has it); a gate the stat's reach — narrowed by the out-of-combat caps — always meets adds nothing: the 90
   crit gates are implied by the `≥ −9` crit cap (no out-of-combat extra carries negative crit) and cost no constraint. Scorer
   side: `outOfCombatSheet` / `statGateViolations` (`domain/EquipConditions.kt`, term for term the model's
   `StatBuilder.outOfCombatStat`). The greedy warm start swaps a broken gated pick for the best ungated item of its slot.

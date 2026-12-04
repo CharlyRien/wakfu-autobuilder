@@ -113,15 +113,15 @@ class ExclusiveGroupTest {
     }
 
     @Test
-    fun `real catalog - the EPIC group is the 115 epics plus 18691 and 18693, the RELIC group the 99 relics`() {
+    fun `real catalog - the EPIC group is the 117 epics plus 18691 and 18693, the RELIC group the 101 relics`() {
         val catalog = WakfuBestBuildFinderAlgorithm.equipments
         val epicGroup = catalog.filter { it.exclusiveGroup == ExclusiveGroup.EPIC }
-        assertThat(catalog.count { it.rarity == Rarity.EPIC }).isEqualTo(115)
-        assertThat(epicGroup.filter { it.rarity == Rarity.EPIC }).hasSize(115)
+        assertThat(catalog.count { it.rarity == Rarity.EPIC }).isEqualTo(117)
+        assertThat(epicGroup.filter { it.rarity == Rarity.EPIC }).hasSize(117)
         assertThat(epicGroup.filter { it.rarity != Rarity.EPIC }.map { it.equipmentId to it.rarity })
             .containsExactlyInAnyOrder(18691 to Rarity.COMMON, 18693 to Rarity.COMMON)
         val relicGroup = catalog.filter { it.exclusiveGroup == ExclusiveGroup.RELIC }
-        assertThat(relicGroup).hasSize(99)
+        assertThat(relicGroup).hasSize(101)
         assertThat(relicGroup.map { it.equipmentId }).containsExactlyInAnyOrderElementsOf(catalog.filter { it.rarity == Rarity.RELIC }.map { it.equipmentId })
         // Only the two exceptions carry the field in equipments.json; every other item follows its rarity.
         assertThat(catalog.filter { it.exclusiveGroupOverride != null }.map { it.equipmentId }).containsExactlyInAnyOrder(18691, 18693)

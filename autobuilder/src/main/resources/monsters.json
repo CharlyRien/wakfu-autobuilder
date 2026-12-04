@@ -6237,6 +6237,23 @@
     "source": "bdata"
   },
   {
+    "id": 5956,
+    "name": {
+      "fr": "Zulnara",
+      "en": "Zulnara",
+      "es": "Zulnara",
+      "pt": "Zulnara"
+    },
+    "level": 253,
+    "hp": 132565,
+    "gfx": 1114205644,
+    "fireResistance": 737,
+    "waterResistance": 637,
+    "earthResistance": 637,
+    "airResistance": 737,
+    "source": "bdata"
+  },
+  {
     "id": 5736,
     "name": {
       "fr": "Zulnara",
@@ -6403,7 +6420,7 @@
       "fr": "Bombe Aveuglante",
       "en": "Blinding Bomb",
       "es": "Bomba cegadora",
-      "pt": "Bomba Asfixiante"
+      "pt": "Bomba Ofuscante"
     },
     "level": 245,
     "hp": 1000000,
@@ -6477,7 +6494,7 @@
       "fr": "Bombe Immolante",
       "en": "Burning Bomb",
       "es": "Bomba inmolante",
-      "pt": "Bomba Ofuscante"
+      "pt": "Bomba Imolante"
     },
     "level": 245,
     "hp": 1000000,
@@ -12632,6 +12649,23 @@
     "source": "bdata"
   },
   {
+    "id": 5951,
+    "name": {
+      "fr": "Arlémia",
+      "en": "Arlemia",
+      "es": "Arlemia",
+      "pt": "Arlêmia"
+    },
+    "level": 200,
+    "hp": 1,
+    "gfx": 1300104,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
     "id": 5787,
     "name": {
       "fr": "Arlémia",
@@ -13159,6 +13193,23 @@
     "source": "bdata"
   },
   {
+    "id": 5936,
+    "name": {
+      "fr": "Volubilis",
+      "en": "Convolvula",
+      "es": "Volubilis",
+      "pt": "Volubilis"
+    },
+    "level": 200,
+    "hp": 1,
+    "gfx": 1117305936,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
     "id": 2788,
     "name": {
       "fr": "Comte Harebourg",
@@ -13267,6 +13318,23 @@
       "pt": "Astrub"
     },
     "gfx": 1300084,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
+    "id": 5952,
+    "name": {
+      "fr": "Ciross",
+      "en": "Cyross",
+      "es": "Ciross",
+      "pt": "Ciross"
+    },
+    "level": 200,
+    "hp": 1,
+    "gfx": 1110805406,
     "fireResistance": 0,
     "waterResistance": 0,
     "earthResistance": 0,
@@ -13676,6 +13744,23 @@
     "source": "bdata"
   },
   {
+    "id": 5953,
+    "name": {
+      "fr": "Frida Mofette",
+      "en": "Frida Mofette",
+      "es": "Frida Mofeta",
+      "pt": "Frida Mofete"
+    },
+    "level": 200,
+    "hp": 1,
+    "gfx": 1110705411,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
     "id": 5411,
     "name": {
       "fr": "Frida Mofette",
@@ -14044,6 +14129,23 @@
     "source": "bdata"
   },
   {
+    "id": 5938,
+    "name": {
+      "fr": "Hellébore",
+      "en": "Hellebore",
+      "es": "Elébora",
+      "pt": "Helébora"
+    },
+    "level": 200,
+    "hp": 1,
+    "gfx": 1117305938,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
     "id": 4059,
     "name": {
       "fr": "Hermie Hondanger",
@@ -14173,6 +14275,23 @@
     "waterResistance": 60,
     "earthResistance": 85,
     "airResistance": 150,
+    "source": "bdata"
+  },
+  {
+    "id": 5939,
+    "name": {
+      "fr": "Ipomée",
+      "en": "Ipomoea",
+      "es": "Ipomoea",
+      "pt": "Ipomeia"
+    },
+    "level": 200,
+    "hp": 1,
+    "gfx": 1117305939,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
     "source": "bdata"
   },
   {
@@ -15112,6 +15231,23 @@
     "source": "bdata"
   },
   {
+    "id": 5935,
+    "name": {
+      "fr": "Moogrr",
+      "en": "Moogrr",
+      "es": "Muuugresa",
+      "pt": "Mugrr"
+    },
+    "level": 200,
+    "hp": 1,
+    "gfx": 121801221,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
     "id": 5811,
     "name": {
       "fr": "Morgouz",
@@ -15806,6 +15942,23 @@
     "source": "bdata"
   },
   {
+    "id": 5948,
+    "name": {
+      "fr": "Patwiche",
+      "en": "Patwick",
+      "es": "Patwichio",
+      "pt": "Patwique"
+    },
+    "level": 200,
+    "hp": 1,
+    "gfx": 145405541,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
     "id": 5541,
     "name": {
       "fr": "Patwiche",
@@ -15977,6 +16130,23 @@
       "pt": "Bonta"
     },
     "gfx": 1100007,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
+    "id": 5937,
+    "name": {
+      "fr": "Églantine",
+      "en": "Rosehip",
+      "es": "Zarzarrosa",
+      "pt": "Eglantina"
+    },
+    "level": 200,
+    "hp": 1,
+    "gfx": 1117305937,
     "fireResistance": 0,
     "waterResistance": 0,
     "earthResistance": 0,
@@ -16556,6 +16726,23 @@
       "es": "Islas de aventura",
       "pt": "Ilha da Aventura"
     },
+    "gfx": 145405538,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
+    "id": 5949,
+    "name": {
+      "fr": "Tom Hâte",
+      "en": "Tom Eyto",
+      "es": "Tom Hate",
+      "pt": "Tom Mate"
+    },
+    "level": 200,
+    "hp": 1,
     "gfx": 145405538,
     "fireResistance": 0,
     "waterResistance": 0,
@@ -30089,10 +30276,10 @@
     "level": 115,
     "hp": 2719,
     "family": {
-      "fr": "Chafers du Nord",
-      "en": "Northern Chafers",
-      "es": "Chafers norteños",
-      "pt": "Chaferes do Norte"
+      "fr": "Laboratoire à Frizettes - Chafers du Nord",
+      "en": "Freezepop Laboratory - Northern Chafers",
+      "es": "Laboratorio de frizziruletas - Chafers norteños",
+      "pt": "Laboratório de Friolitos - Chaferes do Norte"
     },
     "gfx": 150002347,
     "fireResistance": 200,
@@ -30319,10 +30506,10 @@
     "level": 115,
     "hp": 2719,
     "family": {
-      "fr": "Chafers du Nord",
-      "en": "Northern Chafers",
-      "es": "Chafers norteños",
-      "pt": "Chaferes do Norte"
+      "fr": "Laboratoire à Frizettes - Chafers du Nord",
+      "en": "Freezepop Laboratory - Northern Chafers",
+      "es": "Laboratorio de frizziruletas - Chafers norteños",
+      "pt": "Laboratório de Friolitos - Chaferes do Norte"
     },
     "gfx": 150002344,
     "fireResistance": 200,
@@ -30342,10 +30529,10 @@
     "level": 115,
     "hp": 2720,
     "family": {
-      "fr": "Chafers du Nord",
-      "en": "Northern Chafers",
-      "es": "Chafers norteños",
-      "pt": "Chaferes do Norte"
+      "fr": "Laboratoire à Frizettes - Chafers du Nord",
+      "en": "Freezepop Laboratory - Northern Chafers",
+      "es": "Laboratorio de frizziruletas - Chafers norteños",
+      "pt": "Laboratório de Friolitos - Chaferes do Norte"
     },
     "gfx": 150002347,
     "fireResistance": 185,
@@ -30710,10 +30897,10 @@
     "level": 112,
     "hp": 2246,
     "family": {
-      "fr": "Chafers du Nord",
-      "en": "Northern Chafers",
-      "es": "Chafers norteños",
-      "pt": "Chaferes do Norte"
+      "fr": "Laboratoire à Frizettes - Chafers du Nord",
+      "en": "Freezepop Laboratory - Northern Chafers",
+      "es": "Laboratorio de frizziruletas - Chafers norteños",
+      "pt": "Laboratório de Friolitos - Chaferes do Norte"
     },
     "gfx": 150002346,
     "fireResistance": 250,
@@ -30756,10 +30943,10 @@
     "level": 112,
     "hp": 2246,
     "family": {
-      "fr": "Chafers du Nord",
-      "en": "Northern Chafers",
-      "es": "Chafers norteños",
-      "pt": "Chaferes do Norte"
+      "fr": "Laboratoire à Frizettes - Chafers du Nord",
+      "en": "Freezepop Laboratory - Northern Chafers",
+      "es": "Laboratorio de frizziruletas - Chafers norteños",
+      "pt": "Laboratório de Friolitos - Chaferes do Norte"
     },
     "gfx": 150002346,
     "fireResistance": 140,
@@ -31147,10 +31334,10 @@
     "level": 109,
     "hp": 2614,
     "family": {
-      "fr": "Chafers du Nord",
-      "en": "Northern Chafers",
-      "es": "Chafers norteños",
-      "pt": "Chaferes do Norte"
+      "fr": "Laboratoire à Frizettes - Chafers du Nord",
+      "en": "Freezepop Laboratory - Northern Chafers",
+      "es": "Laboratorio de frizziruletas - Chafers norteños",
+      "pt": "Laboratório de Friolitos - Chaferes do Norte"
     },
     "gfx": 150002345,
     "fireResistance": 300,
@@ -33933,6 +34120,23 @@
     "source": "bdata"
   },
   {
+    "id": 5950,
+    "name": {
+      "fr": "Juspark",
+      "en": "Juspark",
+      "es": "Juspark",
+      "pt": "Juspark"
+    },
+    "level": 100,
+    "hp": 1,
+    "gfx": 151805256,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
     "id": 5256,
     "name": {
       "fr": "Juspark",
@@ -33972,6 +34176,23 @@
       "pt": "Eventos"
     },
     "gfx": 61,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
+    "id": 5957,
+    "name": {
+      "fr": "Khida",
+      "en": "Khida",
+      "es": "Khida",
+      "pt": "Khida"
+    },
+    "level": 100,
+    "hp": 1,
+    "gfx": 1114705734,
     "fireResistance": 0,
     "waterResistance": 0,
     "earthResistance": 0,
@@ -37767,6 +37988,29 @@
     "source": "bdata"
   },
   {
+    "id": 5965,
+    "name": {
+      "fr": "Veuve Noire de désir",
+      "en": "Frank Black Widow",
+      "es": "Viuda Negra del deseo",
+      "pt": "Viúvas Negras de Desejo"
+    },
+    "level": 88,
+    "hp": 7041,
+    "family": {
+      "fr": "Quêtes Environnementales de l'Île des Bellaphones",
+      "en": "Bellaphone Island Environmental Quests",
+      "es": "Misiones automáticas de la isla de los belíades",
+      "pt": "Missões Ambientais da Ilha das Beléfones"
+    },
+    "gfx": 103600283,
+    "fireResistance": 295,
+    "waterResistance": 295,
+    "earthResistance": 377,
+    "airResistance": 214,
+    "source": "bdata"
+  },
+  {
     "id": 5795,
     "name": {
       "fr": "Néo-Gligli Royal",
@@ -40639,6 +40883,29 @@
     "source": "bdata"
   },
   {
+    "id": 5928,
+    "name": {
+      "fr": "Volubilis",
+      "en": "Convolvula",
+      "es": "Volubilis",
+      "pt": "Volubilis"
+    },
+    "level": 73,
+    "hp": 4500,
+    "family": {
+      "fr": "Verts de vase",
+      "en": "Sludgemongers",
+      "es": "Limonstruos",
+      "pt": "Vermes Verdes do Lodo"
+    },
+    "gfx": 1117305936,
+    "fireResistance": 343,
+    "waterResistance": 343,
+    "earthResistance": 433,
+    "airResistance": 390,
+    "source": "bdata"
+  },
+  {
     "id": 4734,
     "name": {
       "fr": "Pilier de Défense",
@@ -40659,6 +40926,52 @@
     "waterResistance": 0,
     "earthResistance": 0,
     "airResistance": 0,
+    "source": "bdata"
+  },
+  {
+    "id": 5930,
+    "name": {
+      "fr": "Involucre",
+      "en": "Involucre",
+      "es": "Involucro",
+      "pt": "Invólucro"
+    },
+    "level": 73,
+    "hp": 5400,
+    "family": {
+      "fr": "Verts de vase",
+      "en": "Sludgemongers",
+      "es": "Limonstruos",
+      "pt": "Vermes Verdes do Lodo"
+    },
+    "gfx": 1117205930,
+    "fireResistance": 411,
+    "waterResistance": 411,
+    "earthResistance": 519,
+    "airResistance": 468,
+    "source": "bdata"
+  },
+  {
+    "id": 5922,
+    "name": {
+      "fr": "Khaang",
+      "en": "Khaang",
+      "es": "Khaang",
+      "pt": "Khaang"
+    },
+    "level": 73,
+    "hp": 5786,
+    "family": {
+      "fr": "Hominideux",
+      "en": "Hominidoids",
+      "es": "Hominídeo",
+      "pt": "Hominorrendo"
+    },
+    "gfx": 1117105922,
+    "fireResistance": 205,
+    "waterResistance": 276,
+    "earthResistance": 402,
+    "airResistance": 276,
     "source": "bdata"
   },
   {
@@ -40728,6 +41041,29 @@
     "waterResistance": 189,
     "earthResistance": 303,
     "airResistance": 189,
+    "source": "bdata"
+  },
+  {
+    "id": 5924,
+    "name": {
+      "fr": "Houtant l'orangé",
+      "en": "Orange Utang",
+      "es": "Anaranjután",
+      "pt": "Hotango Laranjo"
+    },
+    "level": 73,
+    "hp": 6943,
+    "family": {
+      "fr": "Hominideux",
+      "en": "Hominidoids",
+      "es": "Hominídeo",
+      "pt": "Hominorrendo"
+    },
+    "gfx": 1117105924,
+    "fireResistance": 246,
+    "waterResistance": 331,
+    "earthResistance": 482,
+    "airResistance": 331,
     "source": "bdata"
   },
   {
@@ -41867,6 +42203,52 @@
     "source": "bdata"
   },
   {
+    "id": 5929,
+    "name": {
+      "fr": "D'eau râle exploratrice",
+      "en": "Swampstump Squarepants",
+      "es": "Abrascóndora exploradora",
+      "pt": "Sarvracora Exploradora"
+    },
+    "level": 68,
+    "hp": 761,
+    "family": {
+      "fr": "Verts de vase",
+      "en": "Sludgemongers",
+      "es": "Limonstruos",
+      "pt": "Vermes Verdes do Lodo"
+    },
+    "gfx": 1117205929,
+    "fireResistance": 82,
+    "waterResistance": 190,
+    "earthResistance": 82,
+    "airResistance": 138,
+    "source": "bdata"
+  },
+  {
+    "id": 5923,
+    "name": {
+      "fr": "Tamarin Dodouss",
+      "en": "Tender Tamariner",
+      "es": "Simiarino Remadulce",
+      "pt": "Tamarinheiro Daguadoce"
+    },
+    "level": 68,
+    "hp": 1074,
+    "family": {
+      "fr": "Hominideux",
+      "en": "Hominidoids",
+      "es": "Hominídeo",
+      "pt": "Hominorrendo"
+    },
+    "gfx": 1117105923,
+    "fireResistance": 307,
+    "waterResistance": 163,
+    "earthResistance": 163,
+    "airResistance": 46,
+    "source": "bdata"
+  },
+  {
     "id": 4256,
     "name": {
       "fr": "Vertigo",
@@ -41913,6 +42295,29 @@
     "source": "bdata"
   },
   {
+    "id": 5963,
+    "name": {
+      "fr": "Carapattroce",
+      "en": "Carapatrocious",
+      "es": "Caparatroz",
+      "pt": "Carapatroz"
+    },
+    "level": 66,
+    "hp": 886,
+    "family": {
+      "fr": "Quêtes Environnementales de l'Île des Bellaphones",
+      "en": "Bellaphone Island Environmental Quests",
+      "es": "Misiones automáticas de la isla de los belíades",
+      "pt": "Missões Ambientais da Ilha das Beléfones"
+    },
+    "gfx": 1106605236,
+    "fireResistance": 232,
+    "waterResistance": 132,
+    "earthResistance": 32,
+    "airResistance": 132,
+    "source": "bdata"
+  },
+  {
     "id": 1858,
     "name": {
       "fr": "Le Faux Dark Vlad",
@@ -41927,6 +42332,282 @@
     "waterResistance": 45,
     "earthResistance": 70,
     "airResistance": 55,
+    "source": "bdata"
+  },
+  {
+    "id": 5975,
+    "name": {
+      "fr": "Bulbambou sévert",
+      "en": "Greendy Bulbamboo",
+      "es": "Bulbambú to'verde",
+      "pt": "Bulbambu Severde"
+    },
+    "level": 66,
+    "hp": 975,
+    "family": {
+      "fr": "Quêtes Environnementales de l'Île des Bellaphones",
+      "en": "Bellaphone Island Environmental Quests",
+      "es": "Misiones automáticas de la isla de los belíades",
+      "pt": "Missões Ambientais da Ilha das Beléfones"
+    },
+    "gfx": 1102905037,
+    "fireResistance": 250,
+    "waterResistance": 250,
+    "earthResistance": 110,
+    "airResistance": 110,
+    "source": "bdata"
+  },
+  {
+    "id": 5976,
+    "name": {
+      "fr": "Bulbiflore sévert",
+      "en": "Greendy Bulbiflor",
+      "es": "Bulbiflor to'verde",
+      "pt": "Bulbiflor Severde"
+    },
+    "level": 66,
+    "hp": 980,
+    "family": {
+      "fr": "Quêtes Environnementales de l'Île des Bellaphones",
+      "en": "Bellaphone Island Environmental Quests",
+      "es": "Misiones automáticas de la isla de los belíades",
+      "pt": "Missões Ambientais da Ilha das Beléfones"
+    },
+    "gfx": 1102905035,
+    "fireResistance": 139,
+    "waterResistance": 39,
+    "earthResistance": 139,
+    "airResistance": 239,
+    "source": "bdata"
+  },
+  {
+    "id": 5977,
+    "name": {
+      "fr": "Bulbuisson sévert",
+      "en": "Greendy Bulbush",
+      "es": "Bulbomatorral to'verde",
+      "pt": "Bulbusto Severde"
+    },
+    "level": 66,
+    "hp": 875,
+    "family": {
+      "fr": "Quêtes Environnementales de l'Île des Bellaphones",
+      "en": "Bellaphone Island Environmental Quests",
+      "es": "Misiones automáticas de la isla de los belíades",
+      "pt": "Missões Ambientais da Ilha das Beléfones"
+    },
+    "gfx": 1102905036,
+    "fireResistance": 139,
+    "waterResistance": 139,
+    "earthResistance": 239,
+    "airResistance": 39,
+    "source": "bdata"
+  },
+  {
+    "id": 5971,
+    "name": {
+      "fr": "Bilbyboy Framboise égaré",
+      "en": "Lost Blue Raspberry Bilbiboy",
+      "es": "Bilbyboy de frambuesa perdido",
+      "pt": "Bilbyboy de Framboesa Perdido"
+    },
+    "level": 66,
+    "hp": 1111,
+    "family": {
+      "fr": "Quêtes Environnementales de l'Île des Bellaphones",
+      "en": "Bellaphone Island Environmental Quests",
+      "es": "Misiones automáticas de la isla de los belíades",
+      "pt": "Missões Ambientais da Ilha das Beléfones"
+    },
+    "gfx": 10,
+    "fireResistance": 141,
+    "waterResistance": 241,
+    "earthResistance": 41,
+    "airResistance": 141,
+    "source": "bdata"
+  },
+  {
+    "id": 5972,
+    "name": {
+      "fr": "Bilbygirl Citron égarée",
+      "en": "Lost Lemon Bilbigirl",
+      "es": "Bilbygirl de limón perdida",
+      "pt": "Bilbygirl de Limão Perdido"
+    },
+    "level": 66,
+    "hp": 1111,
+    "family": {
+      "fr": "Quêtes Environnementales de l'Île des Bellaphones",
+      "en": "Bellaphone Island Environmental Quests",
+      "es": "Misiones automáticas de la isla de los belíades",
+      "pt": "Missões Ambientais da Ilha das Beléfones"
+    },
+    "gfx": 11,
+    "fireResistance": 41,
+    "waterResistance": 141,
+    "earthResistance": 141,
+    "airResistance": 241,
+    "source": "bdata"
+  },
+  {
+    "id": 5973,
+    "name": {
+      "fr": "Bilbygirl Menthe égarée",
+      "en": "Lost Mint Bilbigirl",
+      "es": "Bilbygirl de menta perdida",
+      "pt": "Bilbygirl de Menta Perdida"
+    },
+    "level": 66,
+    "hp": 1111,
+    "family": {
+      "fr": "Quêtes Environnementales de l'Île des Bellaphones",
+      "en": "Bellaphone Island Environmental Quests",
+      "es": "Misiones automáticas de la isla de los belíades",
+      "pt": "Missões Ambientais da Ilha das Beléfones"
+    },
+    "gfx": 11,
+    "fireResistance": 141,
+    "waterResistance": 141,
+    "earthResistance": 241,
+    "airResistance": 41,
+    "source": "bdata"
+  },
+  {
+    "id": 5970,
+    "name": {
+      "fr": "Bilbyboy Fraise égaré",
+      "en": "Lost Strawberry Bilbiboy",
+      "es": "Bilbyboy de fresa perdido",
+      "pt": "Bilbyboy de Morango Perdido"
+    },
+    "level": 66,
+    "hp": 1111,
+    "family": {
+      "fr": "Quêtes Environnementales de l'Île des Bellaphones",
+      "en": "Bellaphone Island Environmental Quests",
+      "es": "Misiones automáticas de la isla de los belíades",
+      "pt": "Missões Ambientais da Ilha das Beléfones"
+    },
+    "gfx": 10,
+    "fireResistance": 241,
+    "waterResistance": 41,
+    "earthResistance": 141,
+    "airResistance": 141,
+    "source": "bdata"
+  },
+  {
+    "id": 5966,
+    "name": {
+      "fr": "Gugu Bleu migrateur",
+      "en": "Migratory Blue Googoo",
+      "es": "Gugu azul migratorio",
+      "pt": "Gluglu Azul Migrador"
+    },
+    "level": 66,
+    "hp": 1003,
+    "family": {
+      "fr": "Quêtes Environnementales de l'Île des Bellaphones",
+      "en": "Bellaphone Island Environmental Quests",
+      "es": "Misiones automáticas de la isla de los belíades",
+      "pt": "Missões Ambientais da Ilha das Beléfones"
+    },
+    "gfx": 101500782,
+    "fireResistance": 200,
+    "waterResistance": 500,
+    "earthResistance": 0,
+    "airResistance": 300,
+    "source": "bdata"
+  },
+  {
+    "id": 5968,
+    "name": {
+      "fr": "Gugu Vert migrateur",
+      "en": "Migratory Green Googoo",
+      "es": "Gugu verde migratorio",
+      "pt": "Gluglu Verde Migrador"
+    },
+    "level": 66,
+    "hp": 1003,
+    "family": {
+      "fr": "Quêtes Environnementales de l'Île des Bellaphones",
+      "en": "Bellaphone Island Environmental Quests",
+      "es": "Misiones automáticas de la isla de los belíades",
+      "pt": "Missões Ambientais da Ilha das Beléfones"
+    },
+    "gfx": 101500781,
+    "fireResistance": 300,
+    "waterResistance": 200,
+    "earthResistance": 500,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
+    "id": 5969,
+    "name": {
+      "fr": "Gugu Violet migrateur",
+      "en": "Migratory Purple Googoo",
+      "es": "Gugu violeta migratorio",
+      "pt": "Gluglu Violeta Migrador"
+    },
+    "level": 66,
+    "hp": 1003,
+    "family": {
+      "fr": "Quêtes Environnementales de l'Île des Bellaphones",
+      "en": "Bellaphone Island Environmental Quests",
+      "es": "Misiones automáticas de la isla de los belíades",
+      "pt": "Missões Ambientais da Ilha das Beléfones"
+    },
+    "gfx": 101500783,
+    "fireResistance": 0,
+    "waterResistance": 300,
+    "earthResistance": 200,
+    "airResistance": 500,
+    "source": "bdata"
+  },
+  {
+    "id": 5967,
+    "name": {
+      "fr": "Gugu Rouge migrateur",
+      "en": "Migratory Red Googoo",
+      "es": "Gugu rojo migratorio",
+      "pt": "Gluglu Vermelho Migrador"
+    },
+    "level": 66,
+    "hp": 1003,
+    "family": {
+      "fr": "Quêtes Environnementales de l'Île des Bellaphones",
+      "en": "Bellaphone Island Environmental Quests",
+      "es": "Misiones automáticas de la isla de los belíades",
+      "pt": "Missões Ambientais da Ilha das Beléfones"
+    },
+    "gfx": 101500780,
+    "fireResistance": 500,
+    "waterResistance": 0,
+    "earthResistance": 300,
+    "airResistance": 200,
+    "source": "bdata"
+  },
+  {
+    "id": 5964,
+    "name": {
+      "fr": "Dragonorrhée pugnante",
+      "en": "Severe Dragonorrhea",
+      "es": "Dragolfo seabundo",
+      "pt": "Dragonorreia Pugnante"
+    },
+    "level": 66,
+    "hp": 772,
+    "family": {
+      "fr": "Quêtes Environnementales de l'Île des Bellaphones",
+      "en": "Bellaphone Island Environmental Quests",
+      "es": "Misiones automáticas de la isla de los belíades",
+      "pt": "Missões Ambientais da Ilha das Beléfones"
+    },
+    "gfx": 1106605232,
+    "fireResistance": 130,
+    "waterResistance": 230,
+    "earthResistance": 130,
+    "airResistance": 30,
     "source": "bdata"
   },
   {
@@ -42008,6 +42689,40 @@
     "level": 65,
     "hp": 950,
     "gfx": 131,
+    "fireResistance": 140,
+    "waterResistance": 45,
+    "earthResistance": 45,
+    "airResistance": 140,
+    "source": "bdata"
+  },
+  {
+    "id": 5960,
+    "name": {
+      "fr": "Bellaphone de la lignée Pourpre",
+      "en": "Crimson Lineage Bellaphone",
+      "es": "Belíade del linaje Púrpura",
+      "pt": "Beléfone da Linhagem Púrpura"
+    },
+    "level": 65,
+    "hp": 950,
+    "gfx": 201,
+    "fireResistance": 140,
+    "waterResistance": 45,
+    "earthResistance": 45,
+    "airResistance": 140,
+    "source": "bdata"
+  },
+  {
+    "id": 5943,
+    "name": {
+      "fr": "Bellaphone de la lignée Pourpre",
+      "en": "Crimson Lineage Bellaphone",
+      "es": "Belíade del linaje Púrpura",
+      "pt": "Beléfone da Linhagem Púrpura"
+    },
+    "level": 65,
+    "hp": 950,
+    "gfx": 200,
     "fireResistance": 140,
     "waterResistance": 45,
     "earthResistance": 45,
@@ -42098,6 +42813,74 @@
     "waterResistance": 35,
     "earthResistance": 60,
     "airResistance": 35,
+    "source": "bdata"
+  },
+  {
+    "id": 5962,
+    "name": {
+      "fr": "Bellaphone de la lignée Ébène",
+      "en": "Ebony Lineage Bellaphone",
+      "es": "Belíade del linaje Ébano",
+      "pt": "Beléfone da Linhagem Ébano"
+    },
+    "level": 65,
+    "hp": 950,
+    "gfx": 200,
+    "fireResistance": 140,
+    "waterResistance": 45,
+    "earthResistance": 45,
+    "airResistance": 140,
+    "source": "bdata"
+  },
+  {
+    "id": 5946,
+    "name": {
+      "fr": "Bellaphone de la lignée Ébène",
+      "en": "Ebony Lineage Bellaphone",
+      "es": "Belíade del linaje Ébano",
+      "pt": "Beléfone da Linhagem Ébano"
+    },
+    "level": 65,
+    "hp": 950,
+    "gfx": 201,
+    "fireResistance": 140,
+    "waterResistance": 45,
+    "earthResistance": 45,
+    "airResistance": 140,
+    "source": "bdata"
+  },
+  {
+    "id": 5941,
+    "name": {
+      "fr": "Bellaphone de la lignée Émeraude",
+      "en": "Emerald Lineage Bellaphone",
+      "es": "Belíade del linaje Esmeralda",
+      "pt": "Beléfone da Linhagem Esmeralda"
+    },
+    "level": 65,
+    "hp": 950,
+    "gfx": 200,
+    "fireResistance": 140,
+    "waterResistance": 45,
+    "earthResistance": 45,
+    "airResistance": 140,
+    "source": "bdata"
+  },
+  {
+    "id": 5958,
+    "name": {
+      "fr": "Bellaphone de la lignée Émeraude",
+      "en": "Emerald Lineage Bellaphone",
+      "es": "Belíade del linaje Esmeralda",
+      "pt": "Beléfone da Linhagem Esmeralda"
+    },
+    "level": 65,
+    "hp": 950,
+    "gfx": 201,
+    "fireResistance": 140,
+    "waterResistance": 45,
+    "earthResistance": 45,
+    "airResistance": 140,
     "source": "bdata"
   },
   {
@@ -42233,6 +43016,40 @@
     "source": "bdata"
   },
   {
+    "id": 5945,
+    "name": {
+      "fr": "Bellaphone de la lignée Ivoire",
+      "en": "Ivory Lineage Bellaphone",
+      "es": "Belíade del linaje Marfil",
+      "pt": "Beléfone da Linhagem Marfim"
+    },
+    "level": 65,
+    "hp": 950,
+    "gfx": 200,
+    "fireResistance": 140,
+    "waterResistance": 45,
+    "earthResistance": 45,
+    "airResistance": 140,
+    "source": "bdata"
+  },
+  {
+    "id": 5961,
+    "name": {
+      "fr": "Bellaphone de la lignée Ivoire",
+      "en": "Ivory Lineage Bellaphone",
+      "es": "Belíade del linaje Marfil",
+      "pt": "Beléfone da Linhagem Marfim"
+    },
+    "level": 65,
+    "hp": 950,
+    "gfx": 201,
+    "fireResistance": 140,
+    "waterResistance": 45,
+    "earthResistance": 45,
+    "airResistance": 140,
+    "source": "bdata"
+  },
+  {
     "id": 5481,
     "name": {
       "fr": "Lela",
@@ -42333,6 +43150,23 @@
     "waterResistance": 25,
     "earthResistance": 35,
     "airResistance": 5,
+    "source": "bdata"
+  },
+  {
+    "id": 5944,
+    "name": {
+      "fr": "Bellaphone de la lignée Ocre",
+      "en": "Ochre Lineage Bellaphone",
+      "es": "Belíade del linaje Ocre",
+      "pt": "Beléfone da Linhagem Ocre"
+    },
+    "level": 65,
+    "hp": 950,
+    "gfx": 200,
+    "fireResistance": 140,
+    "waterResistance": 45,
+    "earthResistance": 45,
+    "airResistance": 140,
     "source": "bdata"
   },
   {
@@ -42471,6 +43305,40 @@
     "waterResistance": 120,
     "earthResistance": 120,
     "airResistance": 120,
+    "source": "bdata"
+  },
+  {
+    "id": 5942,
+    "name": {
+      "fr": "Bellaphone de la lignée Turquoise",
+      "en": "Turquoise Lineage Bellaphone",
+      "es": "Belíade del linaje Turquesa",
+      "pt": "Beléfone da Linhagem Turquesa"
+    },
+    "level": 65,
+    "hp": 950,
+    "gfx": 200,
+    "fireResistance": 140,
+    "waterResistance": 45,
+    "earthResistance": 45,
+    "airResistance": 140,
+    "source": "bdata"
+  },
+  {
+    "id": 5959,
+    "name": {
+      "fr": "Bellaphone de la lignée Turquoise",
+      "en": "Turquoise Lineage Bellaphone",
+      "es": "Belíade del linaje Turquesa",
+      "pt": "Beléfone da Linhagem Turquesa"
+    },
+    "level": 65,
+    "hp": 950,
+    "gfx": 201,
+    "fireResistance": 140,
+    "waterResistance": 45,
+    "earthResistance": 45,
+    "airResistance": 140,
     "source": "bdata"
   },
   {
@@ -42688,6 +43556,29 @@
     "waterResistance": 182,
     "earthResistance": 265,
     "airResistance": 182,
+    "source": "bdata"
+  },
+  {
+    "id": 5920,
+    "name": {
+      "fr": "Bonopabo",
+      "en": "Bonoblech",
+      "es": "Feonobo",
+      "pt": "Bonãobelo"
+    },
+    "level": 63,
+    "hp": 895,
+    "family": {
+      "fr": "Hominideux",
+      "en": "Hominidoids",
+      "es": "Hominídeo",
+      "pt": "Hominorrendo"
+    },
+    "gfx": 1117105920,
+    "fireResistance": 256,
+    "waterResistance": 136,
+    "earthResistance": 136,
+    "airResistance": 38,
     "source": "bdata"
   },
   {
@@ -42918,6 +43809,29 @@
     "waterResistance": 130,
     "earthResistance": 130,
     "airResistance": 130,
+    "source": "bdata"
+  },
+  {
+    "id": 5926,
+    "name": {
+      "fr": "Saulitaire",
+      "en": "Willonely",
+      "es": "Saulitario",
+      "pt": "Salgueilitário"
+    },
+    "level": 63,
+    "hp": 900,
+    "family": {
+      "fr": "Verts de vase",
+      "en": "Sludgemongers",
+      "es": "Limonstruos",
+      "pt": "Vermes Verdes do Lodo"
+    },
+    "gfx": 1117205926,
+    "fireResistance": 272,
+    "waterResistance": 182,
+    "earthResistance": 230,
+    "airResistance": 182,
     "source": "bdata"
   },
   {
@@ -43505,6 +44419,29 @@
     "source": "bdata"
   },
   {
+    "id": 5919,
+    "name": {
+      "fr": "Gorrible",
+      "en": "Gorriblah",
+      "es": "Gorrible",
+      "pt": "Gorrível"
+    },
+    "level": 59,
+    "hp": 1121,
+    "family": {
+      "fr": "Hominideux",
+      "en": "Hominidoids",
+      "es": "Hominídeo",
+      "pt": "Hominorrendo"
+    },
+    "gfx": 1117105919,
+    "fireResistance": 128,
+    "waterResistance": 223,
+    "earthResistance": 321,
+    "airResistance": 223,
+    "source": "bdata"
+  },
+  {
     "id": 4242,
     "name": {
       "fr": "Skouale Marteau",
@@ -43548,6 +44485,52 @@
     "waterResistance": 105,
     "earthResistance": 105,
     "airResistance": 183,
+    "source": "bdata"
+  },
+  {
+    "id": 5927,
+    "name": {
+      "fr": "Gelotus",
+      "en": "Jellotus",
+      "es": "Geloto",
+      "pt": "Gelótus"
+    },
+    "level": 59,
+    "hp": 745,
+    "family": {
+      "fr": "Verts de vase",
+      "en": "Sludgemongers",
+      "es": "Limonstruos",
+      "pt": "Vermes Verdes do Lodo"
+    },
+    "gfx": 1117205927,
+    "fireResistance": 120,
+    "waterResistance": 73,
+    "earthResistance": 73,
+    "airResistance": 163,
+    "source": "bdata"
+  },
+  {
+    "id": 5934,
+    "name": {
+      "fr": "Kappalgue",
+      "en": "Kappalgae",
+      "es": "Kappalga",
+      "pt": "Kappalga"
+    },
+    "level": 59,
+    "hp": 780,
+    "family": {
+      "fr": "Verts de vase",
+      "en": "Sludgemongers",
+      "es": "Limonstruos",
+      "pt": "Vermes Verdes do Lodo"
+    },
+    "gfx": 1117205934,
+    "fireResistance": 73,
+    "waterResistance": 120,
+    "earthResistance": 163,
+    "airResistance": 73,
     "source": "bdata"
   },
   {
@@ -43689,6 +44672,52 @@
     "source": "bdata"
   },
   {
+    "id": 5981,
+    "name": {
+      "fr": "Aerafal",
+      "en": "Aerafal",
+      "es": "Aerafal",
+      "pt": "Aerafal"
+    },
+    "level": 57,
+    "hp": 423,
+    "family": {
+      "fr": "Île des Bellaphones",
+      "en": "Bellaphone Island",
+      "es": "Isla de los belíades",
+      "pt": "Ilha das Beléfones"
+    },
+    "gfx": 1117605981,
+    "fireResistance": -59,
+    "waterResistance": 176,
+    "earthResistance": 97,
+    "airResistance": 97,
+    "source": "bdata"
+  },
+  {
+    "id": 5982,
+    "name": {
+      "fr": "Aguabrial",
+      "en": "Aguabrial",
+      "es": "Aguabrial",
+      "pt": "Aguabrial"
+    },
+    "level": 57,
+    "hp": 423,
+    "family": {
+      "fr": "Île des Bellaphones",
+      "en": "Bellaphone Island",
+      "es": "Isla de los belíades",
+      "pt": "Ilha das Beléfones"
+    },
+    "gfx": 1117605982,
+    "fireResistance": -59,
+    "waterResistance": 176,
+    "earthResistance": 97,
+    "airResistance": 97,
+    "source": "bdata"
+  },
+  {
     "id": 5386,
     "name": {
       "fr": "Parrapuits",
@@ -43781,6 +44810,144 @@
     "source": "bdata"
   },
   {
+    "id": 5985,
+    "name": {
+      "fr": "Dardondakal",
+      "en": "Dardondakal",
+      "es": "Dardondakal",
+      "pt": "Dardondakal"
+    },
+    "level": 57,
+    "hp": 423,
+    "family": {
+      "fr": "Île des Bellaphones",
+      "en": "Bellaphone Island",
+      "es": "Isla de los belíades",
+      "pt": "Ilha das Beléfones"
+    },
+    "gfx": 1117605985,
+    "fireResistance": -59,
+    "waterResistance": 176,
+    "earthResistance": 97,
+    "airResistance": 97,
+    "source": "bdata"
+  },
+  {
+    "id": 5921,
+    "name": {
+      "fr": "Drilldicule",
+      "en": "Drildiculous",
+      "es": "Drildículo",
+      "pt": "Tolodril"
+    },
+    "level": 57,
+    "hp": 754,
+    "family": {
+      "fr": "Hominideux",
+      "en": "Hominidoids",
+      "es": "Hominídeo",
+      "pt": "Hominorrendo"
+    },
+    "gfx": 1117105921,
+    "fireResistance": 97,
+    "waterResistance": 224,
+    "earthResistance": 55,
+    "airResistance": 97,
+    "source": "bdata"
+  },
+  {
+    "id": 5986,
+    "name": {
+      "fr": "Grougalorasalar",
+      "en": "Grougalorasalar",
+      "es": "Grugalorasalar",
+      "pt": "Grugalorasalar"
+    },
+    "level": 57,
+    "hp": 423,
+    "family": {
+      "fr": "Île des Bellaphones",
+      "en": "Bellaphone Island",
+      "es": "Isla de los belíades",
+      "pt": "Ilha das Beléfones"
+    },
+    "gfx": 1117605986,
+    "fireResistance": -59,
+    "waterResistance": 176,
+    "earthResistance": 97,
+    "airResistance": 97,
+    "source": "bdata"
+  },
+  {
+    "id": 5983,
+    "name": {
+      "fr": "Ignemikhal",
+      "en": "Ignemikhal",
+      "es": "Ignemikhal",
+      "pt": "Ignemikhal"
+    },
+    "level": 57,
+    "hp": 423,
+    "family": {
+      "fr": "Île des Bellaphones",
+      "en": "Bellaphone Island",
+      "es": "Isla de los belíades",
+      "pt": "Ilha das Beléfones"
+    },
+    "gfx": 1117605983,
+    "fireResistance": -59,
+    "waterResistance": 176,
+    "earthResistance": 97,
+    "airResistance": 97,
+    "source": "bdata"
+  },
+  {
+    "id": 5980,
+    "name": {
+      "fr": "Krala",
+      "en": "Krala",
+      "es": "Krala",
+      "pt": "Krala"
+    },
+    "level": 57,
+    "hp": 423,
+    "family": {
+      "fr": "Île des Bellaphones",
+      "en": "Bellaphone Island",
+      "es": "Isla de los belíades",
+      "pt": "Ilha das Beléfones"
+    },
+    "gfx": 1109805376,
+    "fireResistance": -59,
+    "waterResistance": 176,
+    "earthResistance": 97,
+    "airResistance": 97,
+    "source": "bdata"
+  },
+  {
+    "id": 5979,
+    "name": {
+      "fr": "Kralamour",
+      "en": "Kralove",
+      "es": "Kralamar",
+      "pt": "Kralamor"
+    },
+    "level": 57,
+    "hp": 423,
+    "family": {
+      "fr": "Île des Bellaphones",
+      "en": "Bellaphone Island",
+      "es": "Isla de los belíades",
+      "pt": "Ilha das Beléfones"
+    },
+    "gfx": 188104239,
+    "fireResistance": -59,
+    "waterResistance": 176,
+    "earthResistance": 97,
+    "airResistance": 97,
+    "source": "bdata"
+  },
+  {
     "id": 4239,
     "name": {
       "fr": "Kralamour",
@@ -43804,6 +44971,29 @@
     "source": "bdata"
   },
   {
+    "id": 5925,
+    "name": {
+      "fr": "Abrâle d'eau",
+      "en": "Swampstump",
+      "es": "Abrascón",
+      "pt": "Sarvracura"
+    },
+    "level": 57,
+    "hp": 634,
+    "family": {
+      "fr": "Verts de vase",
+      "en": "Sludgemongers",
+      "es": "Limonstruos",
+      "pt": "Vermes Verdes do Lodo"
+    },
+    "gfx": 1117205925,
+    "fireResistance": 68,
+    "waterResistance": 158,
+    "earthResistance": 68,
+    "airResistance": 115,
+    "source": "bdata"
+  },
+  {
     "id": 4241,
     "name": {
       "fr": "Skoualinou",
@@ -43824,6 +45014,29 @@
     "waterResistance": 83,
     "earthResistance": 83,
     "airResistance": -35,
+    "source": "bdata"
+  },
+  {
+    "id": 5984,
+    "name": {
+      "fr": "Terrakourial",
+      "en": "Terrakourial",
+      "es": "Terrakurial",
+      "pt": "Terrakurial"
+    },
+    "level": 57,
+    "hp": 423,
+    "family": {
+      "fr": "Île des Bellaphones",
+      "en": "Bellaphone Island",
+      "es": "Isla de los belíades",
+      "pt": "Ilha das Beléfones"
+    },
+    "gfx": 1117605984,
+    "fireResistance": -59,
+    "waterResistance": 176,
+    "earthResistance": 97,
+    "airResistance": 97,
     "source": "bdata"
   },
   {
@@ -46478,6 +47691,23 @@
     "source": "bdata"
   },
   {
+    "id": 5947,
+    "name": {
+      "fr": "Bell'œuf",
+      "en": "Bellovum",
+      "es": "Belíovo",
+      "pt": "Belovo"
+    },
+    "level": 44,
+    "hp": 600,
+    "gfx": 1117205947,
+    "fireResistance": 100,
+    "waterResistance": 100,
+    "earthResistance": 100,
+    "airResistance": 100,
+    "source": "bdata"
+  },
+  {
     "id": 5379,
     "name": {
       "fr": "Bwork brûlé",
@@ -48141,7 +49371,7 @@
       "fr": "Gugu Bleu",
       "en": "Blue Googoo",
       "es": "Gugu azul",
-      "pt": "Gluglu azul"
+      "pt": "Gluglu Azul"
     },
     "level": 30,
     "hp": 153,
@@ -54283,23 +55513,6 @@
     "source": "bdata"
   },
   {
-    "id": 4588,
-    "name": {
-      "fr": "Garde d'Amakna",
-      "en": "Amaknian Guard",
-      "es": "Guarda de Amakna",
-      "pt": "Guarda de Amakna"
-    },
-    "level": 1,
-    "hp": 1,
-    "gfx": 1032,
-    "fireResistance": 0,
-    "waterResistance": 0,
-    "earthResistance": 0,
-    "airResistance": 0,
-    "source": "bdata"
-  },
-  {
     "id": 4590,
     "name": {
       "fr": "Garde d'Amakna",
@@ -54310,6 +55523,23 @@
     "level": 1,
     "hp": 1,
     "gfx": 150,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
+    "id": 4588,
+    "name": {
+      "fr": "Garde d'Amakna",
+      "en": "Amaknian Guard",
+      "es": "Guarda de Amakna",
+      "pt": "Guarda de Amakna"
+    },
+    "level": 1,
+    "hp": 1,
+    "gfx": 1032,
     "fireResistance": 0,
     "waterResistance": 0,
     "earthResistance": 0,
@@ -55532,6 +56762,29 @@
     },
     "level": 1,
     "hp": 1,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
+    "id": 5974,
+    "name": {
+      "fr": "Crapaud daltonien",
+      "en": "Colorblind Toad",
+      "es": "Sapo daltónico",
+      "pt": "Sapo Daltônico"
+    },
+    "level": 1,
+    "hp": 1,
+    "family": {
+      "fr": "Quêtes Environnementales de l'Île des Bellaphones",
+      "en": "Bellaphone Island Environmental Quests",
+      "es": "Misiones automáticas de la isla de los belíades",
+      "pt": "Missões Ambientais da Ilha das Beléfones"
+    },
+    "gfx": 104002124,
     "fireResistance": 0,
     "waterResistance": 0,
     "earthResistance": 0,
@@ -57175,10 +58428,10 @@
     "level": 1,
     "hp": 1,
     "family": {
-      "fr": "Chafers du Nord",
-      "en": "Northern Chafers",
-      "es": "Chafers norteños",
-      "pt": "Chaferes do Norte"
+      "fr": "Laboratoire à Frizettes - Chafers du Nord",
+      "en": "Freezepop Laboratory - Northern Chafers",
+      "es": "Laboratorio de frizziruletas - Chafers norteños",
+      "pt": "Laboratório de Friolitos - Chaferes do Norte"
     },
     "gfx": 130001483,
     "fireResistance": 0,
@@ -57666,6 +58919,23 @@
     "source": "bdata"
   },
   {
+    "id": 5978,
+    "name": {
+      "fr": "Œuf Ivoire",
+      "en": "Ivory Egg",
+      "es": "Huevo marfil",
+      "pt": "Ovo Marfim"
+    },
+    "level": 1,
+    "hp": 1,
+    "gfx": 100505978,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
     "id": 3934,
     "name": {
       "fr": "Jang Haufait",
@@ -57705,6 +58975,23 @@
       "pt": "Missão Mugrr"
     },
     "gfx": 80,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
+    "id": 5954,
+    "name": {
+      "fr": "Karlin",
+      "en": "Karlin",
+      "es": "Karlin",
+      "pt": "Pugg"
+    },
+    "level": 1,
+    "hp": 1,
+    "gfx": 150,
     "fireResistance": 0,
     "waterResistance": 0,
     "earthResistance": 0,
@@ -58877,6 +60164,29 @@
     "source": "bdata"
   },
   {
+    "id": 2335,
+    "name": {
+      "fr": "Sac à patates",
+      "en": "Mr. Punchy",
+      "es": "Saco de Papas",
+      "pt": "Rolha de Poço"
+    },
+    "level": 1,
+    "hp": 1000000,
+    "family": {
+      "fr": "Extra Incarnam",
+      "en": "Extra Incarnam",
+      "es": "Extra Incarnam",
+      "pt": "Extra Incarnam"
+    },
+    "gfx": 117101012,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
     "id": 5466,
     "name": {
       "fr": "Sac à patates",
@@ -58914,29 +60224,6 @@
       "en": "Incarnam",
       "es": "Incarnam",
       "pt": "Incarnam"
-    },
-    "gfx": 117101012,
-    "fireResistance": 0,
-    "waterResistance": 0,
-    "earthResistance": 0,
-    "airResistance": 0,
-    "source": "bdata"
-  },
-  {
-    "id": 2335,
-    "name": {
-      "fr": "Sac à patates",
-      "en": "Mr. Punchy",
-      "es": "Saco de Papas",
-      "pt": "Rolha de Poço"
-    },
-    "level": 1,
-    "hp": 1000000,
-    "family": {
-      "fr": "Extra Incarnam",
-      "en": "Extra Incarnam",
-      "es": "Extra Incarnam",
-      "pt": "Extra Incarnam"
     },
     "gfx": 117101012,
     "fireResistance": 0,
@@ -62384,6 +63671,23 @@
       "pt": "Escarnados"
     },
     "gfx": 23,
+    "fireResistance": 0,
+    "waterResistance": 0,
+    "earthResistance": 0,
+    "airResistance": 0,
+    "source": "bdata"
+  },
+  {
+    "id": 5955,
+    "name": {
+      "fr": "Verna l'Imperturbable",
+      "en": "Verna the Unfazed",
+      "es": "Verna la Imperturbable",
+      "pt": "Verna, a Imperturbável"
+    },
+    "level": 1,
+    "hp": 1,
+    "gfx": 117904549,
     "fireResistance": 0,
     "waterResistance": 0,
     "earthResistance": 0,

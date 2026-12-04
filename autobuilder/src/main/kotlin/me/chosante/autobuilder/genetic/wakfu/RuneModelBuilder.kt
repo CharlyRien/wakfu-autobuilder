@@ -854,7 +854,7 @@ private fun negativeTargets(stat: Characteristic): Set<Characteristic> =
  * Narrowing it to the gates that can fail was measured and changes nothing (2026-10-12): every catalog gate on a rune stat
  * (distance mastery ≥ 400 / ≤ 500, lock ≥ 400 / ≥ 500 / ≤ 500 / ≤ 600, dodge ≥ 500 / ≤ 600) is posted by the model on the
  * level-200 / 245 pools that hold it (its reach crosses the value: [StatBuilder.applyItemStatGates]), and the gates that can
- * never fail (the 89 `critical hit > −10`) read no rune type. Both sides of the distance band are in those pools, so a side-aware
+ * never fail (the 90 `critical hit > −10`) read no rune type. Both sides of the distance band are in those pools, so a side-aware
  * read would be the same as opaque. On requests with non-damage rune rows (the GUI default) the general fold offers every
  * type on every carrier and reads nothing here; the only model it grows is the free collapse (MD245F: 28,107 → 31,049 vars),
  * and the hybrid's fold stage prunes without it ([createRuneModel]'s `foldSearchReads`).

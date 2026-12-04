@@ -1543,7 +1543,7 @@ internal class StatBuilder(
      * relaxed / floored stages, the E8 re-solves) runs; the scorer-side twin is `statGateViolations` (domain/EquipConditions.kt).
      *
      * A gate every build of the model meets anyway ([outOfCombatReach] — the tracked reach, narrowed by the caps above) adds
-     * nothing: the 89 "critical hit > −10" gates are implied by the `≥ −9` crit cap as long as no out-of-combat extra carries
+     * nothing: the 90 "critical hit > −10" gates are implied by the `≥ −9` crit cap as long as no out-of-combat extra carries
      * negative crit (none in the data), so they cost no constraint.
      *
      * The certificates ignore the gates: they only REMOVE builds, so every bound computed without them stays an upper bound
