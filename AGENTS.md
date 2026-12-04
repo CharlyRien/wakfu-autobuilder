@@ -79,7 +79,8 @@ These types are the vocabulary of the whole codebase — learn them first.
   validity caps: at most **1 item of each group** per build. That is the old "≤ 1 EPIC, ≤ 1 RELIC" rule, except that the
   EPIC group also holds two COMMON items (18691 Piquants du Guerrier Trool anciens, AP +1; 18693 Sain Turastil ancienne,
   MP +1). An item follows its rarity's group unless `equipments.json` says otherwise (`"exclusiveGroup"`, written for those
-  two only), so synthetic test items keep their meaning. Every budget reads the group (CP-SAT, `isValid`, warm start,
+  two only), so synthetic test items keep their meaning. Since 1.94.3 four level-65 epics / relics (33523, 33553, 33524,
+  33554) carry neither CDN property; they stay in their rarity's group (checked in game: relics do not stack). Every budget reads the group (CP-SAT, `isValid`, warm start,
   `validateRequest`, domination, the declared domains, the certificates); the epic / relic **sublimation carrier** stays the
   RARITY — an ASSUMPTION (game knowledge; the CDN does not settle it: its "epic / relic gem slot" properties 19 / 20 are on
   only the nation rings and swords), pending a client-bytecode check. The certificates already let an EPIC-group item pass
